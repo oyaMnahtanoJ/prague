@@ -2,17 +2,19 @@
 UPDATED = '23 September 2026'
 BASE = 'Jungmann Hotel, Jungmannovo náměstí 2, 110 00 Prague, Czech Republic'
 CZK_NIS = 0.1413
-USD_NIS = 3.017
 SOURCES = {
  'municipal': ('Book an English tour', 'https://www.obecnidum.cz/en/tours/'),
  'hall': ('Old Town Hall tickets', 'https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/'),
  'troja': ('Garden information', 'https://www.botanicka.cz/pro-navstevniky/zakladni-informace/oteviraci-doba.html'),
- 'crystal': ('Crystal Garden programme', 'https://www.botanicka.cz/en/articles/events/what-s-on-this-year'),
+ 'castle': ('Castle opening hours', 'https://www.hrad.cz/en/prague-castle-for-visitors/opening-hours'),
+ 'jewish-rules': ('Jewish Museum visitor rules', 'https://c.jewishmuseum.cz/files/VisitorRulesoftheJMP_valid01.12.2025.pdf'),
+ 'jewish-hours': ('Jewish Town opening hours', 'https://www.jewishmuseum.cz/en/info/visit/opening-hours/'),
+ 'ceremonial': ('Ceremonial Hall access', 'https://www.jewishmuseum.cz/en/explore/sites/ceremonial-hall/'),
+ 'nicholas': ('St Nicholas opening hours', 'https://www.stnicholas.cz/en/tours/opening-hours/'),
  'fares': ('PID fares', 'https://pid.cz/en/tickets-and-fare/'),
  'pid': ('Journey planner', 'https://pid.cz/en/'),
  'funicular': ('Funicular information', 'https://pid.cz/en/funicular/'),
  'czk-rate': ('CZK / NIS rate', 'https://wise.com/us/currency-converter/czk-to-ils-rate'),
- 'usd-rate': ('USD / NIS rate', 'https://wise.com/us/currency-converter/usd-to-ils-rate'),
 }
 
 def row(name, kind, mode, low, high, text, note='', target=None, cover=()):
@@ -44,9 +46,10 @@ DAYS = [
            'Descend towards Malostranská, take a suitable tram towards Old Town, then walk to Staroměstské náměstí for the tree, stalls and illuminated façades.',
            'If the Castle stairs are slippery, return to the Castle tram stop or use a car from a legal road pickup.',cover=('old-market',)),
       ], dinner='Evening: choose dinner on the Old Town route towards Jungmann Hotel, about 5–10 min from the market, then roughly 5–10 min to the hotel depending on the restaurant. Directly from Old Town Square to the hotel: walk 8–12 min.',
-      notes=[('Saturday routing','The Jewish Museum is closed on Saturdays. Saturday also avoids the cathedral’s later Sunday tourist opening.')]),
+      notes=[('Saturday routing','The Jewish Museum is closed on Saturdays. Saturday also avoids the cathedral’s later Sunday tourist opening; the Castle complex itself is open on Sunday mornings.')],
+      constraints=[('Winter closing','Castle circuit interiors close at 16:00; St Vitus Cathedral last entry is 15:40. Finish the circuit before the separately ticketed Lobkowicz Palace. Keep the approach and lunch compact so a leisurely breakfast does not consume the indoor visiting window. These are deadlines, not suggested arrival times.','castle')]),
  dict(id='d3', date='2026-12-20', label='Sun · 20 Dec', title='Troja, Old Town Hall and the Clock',
-      intro='Troja takes no more than half the day, including travel. Return directly to Old Town for lunch, the Town Hall interiors and the square; no hotel break is built in.',
+      intro='Troja takes no more than half the day, including travel. Return directly to the Old Town Hall ticket desk before lunch, then arrange lunch and the tower around an available English interiors tour; no hotel break is built in.',
       rows=[
        row('Fata Morgana, Prague Botanical Garden','tropical greenhouse','Bolt / Uber, including collection and entry walk',30,45,
            'From Jungmann Hotel, use the app’s legal pickup point and go directly to the Fata Morgana entrance at Trojská 750/194. Focus on the greenhouse rather than trying to cover the entire garden.',
@@ -54,18 +57,22 @@ DAYS = [
        row('Troja outdoor collections','botanical garden / vineyard viewpoint','walk between garden sections',10,15,
            'Make one compact circuit through the ornamental garden towards St Claire’s Vineyard viewpoint. Skip distant collections; this is a short outdoor complement to the greenhouse.',
            'Leave through an open southern exit towards Kovárna for the car back to the centre.',target='Botanická zahrada Praha Kovárna'),
-       row('Lunch near Old Town Square','meal','walk to pickup + Bolt / Uber + short walk',30,45,
-           'Return straight to the Old Town edge and walk to lunch near the square. Vehicles cannot drop you at every pedestrianised doorway.',
-           'Public transport is approximately 45–65 min. Keep the entire Troja outing within half a day, including both journeys; shorten the outdoor circuit first if delayed.',target='Staroměstské náměstí Prague'),
+       row('Old Town Hall ticket desk','visitor service','walk to pickup + Bolt / Uber + short walk',30,45,
+           'Return straight to the Old Town edge and walk to the Town Hall desk before lunch. Ask for an available English Circuit A departure and buy the tower admission plus the guided-tour supplement. Vehicles cannot drop you at every pedestrianised doorway.',
+           'Public transport is approximately 45–65 min. Keep the entire Troja outing within half a day, including both journeys; shorten the outdoor circuit first if delayed.',target='Old Town Hall Staroměstské náměstí 1 Prague'),
+       row('Lunch near Old Town Square','meal','walk',3,5,
+           'Choose somewhere near the square after confirming the tour departure. If the next suitable tour is soon, visit first and have lunch afterwards.',target='Staroměstské náměstí Prague'),
        row('Old Town Hall','historic interiors / tower','walk + entry allowance',5,10,
-           'Visit the historical rooms on an English tour and go up the tower. Choose the appropriate combined ticket.',
-           'Reserve a Sunday afternoon tour with margin after the garden, transfer and lunch. If no suitable English tour is offered, exchange this block with Tuesday’s Municipal House visit, subject to both programmes.',cover=('hall',)),
+           'Take English Circuit A for the chapel, historical rooms and underground, and visit the tower around that departure. Circuit B covers only the underground.',
+           'Online tickets cover the tower only; the guided-tour supplement is sold on site on the day. If no suitable English Circuit A departure remains, visit the tower and square, then check another day without displacing a booked Municipal House tour.',cover=('hall',)),
        row('Old Town Square and Týn','historic square / church exterior','walk',2,3,
            'Explore Staroměstské náměstí and see the Church of Our Lady before Týn from outside. This is the architectural visit; Saturday is for the Christmas market.',target='Church of Our Lady before Týn Prague',cover=('old-square','tyn')),
        row('Astronomical Clock','clock exterior','walk',2,3,
            'See the dial and façade. Catch the hourly procession if convenient; no need to wait for the next one just for the show.',target='Prague Astronomical Clock',cover=('clock',)),
       ], dinner='Evening: choose dinner towards Jungmann Hotel, approximately 5–10 min on foot, then another 5–10 min to the hotel depending on the restaurant. Directly from the Astronomical Clock to the hotel: walk 8–12 min.',
-      notes=[]),
+      notes=[],
+      constraints=[('Garden closing','The outdoor collections and Fata Morgana close at 16:00 in December. The planned morning half-day leaves this margin; do not turn it into a full-day outing.','troja'),
+                   ('Town Hall tour availability','Check the dated December English Circuit A programme near the trip. Current English departures do not guarantee a suitable Sunday afternoon place; confirm availability at the desk before lunch.','hall')]),
  dict(id='d4', date='2026-12-21', label='Mon · 21 Dec', title='Shopping',
       intro='A full shopping day with no museum reservations. Spend longer wherever you find things you like.',
       rows=[
@@ -86,9 +93,12 @@ DAYS = [
        row('Celetná and Powder Gate','historic street / gate exterior','walk from Josefov via Old Town',15,20,'Continue through Old Town and east along Celetná to the Powder Gate.',target='Powder Tower Prague'),
        row('Obecní dům, Municipal House','Art Nouveau interior tour','walk',2,5,
            'Take an English guided tour of the interiors.',
-           'Reserve an available English tour for Tuesday. If necessary, exchange this visit with Sunday’s Old Town Hall block rather than forcing unavailable slots.',cover=('municipal',)),
+           'Reserve a Tuesday afternoon English tour with enough margin after the Jewish quarter, lunch and the walk. If the published programme does not fit, reconsider the order before paying; do not assume this booked visit can later swap with Sunday’s walk-up Town Hall tour.',cover=('municipal',)),
       ], dinner='Evening: dinner near Náměstí Republiky or along Na Příkopě towards the hotel, about 5–10 min on foot; then approximately 5–15 min to Jungmann Hotel depending on the restaurant. Directly from the Municipal House to the hotel: walk 12–16 min.',
-      notes=[('Jewish Museum circuit','The Jewish Museum consists of several sites, not another building after the synagogues. The five sites above form the planned circuit.')]),
+      notes=[('Jewish Museum circuit','The Jewish Museum consists of several sites, not another building after the synagogues. The five sites above form the planned core circuit. Klausen Synagogue and the Ceremonial Hall beside the cemetery exit are optional additions only if access is confirmed and there is time before the booked Municipal House tour. Their proximity saves walking, not visiting time.')],
+      constraints=[('Winter closing','Museum sites close at 16:30; plan entry to the final museum site by 16:00 at the latest, earlier for an unhurried visit. The museum guarantees entry only until 30 minutes before closing and starts clearing sites 10 minutes before closing.','jewish-rules'),
+                   ('Old-New Synagogue','The separately administered Old-New Synagogue currently lists winter closing at 17:00. Keep it in the morning route rather than relying on this later closing.','jewish-hours'),
+                   ('Conditional museum extras','The 2026 visitor rules describe Klausen as partially open for temporary exhibitions and anticipated the Ceremonial Hall reopening in the second half of 2026. The Hall’s own page still reports closure for renovation. Recheck both before the trip; ticket inclusion is not confirmation of access.','ceremonial')]),
  dict(id='d6', date='2026-12-23', label='Wed · 23 Dec', title='Petřín, Lesser Town, books and Charles Bridge',
       intro='Reach Petřín by funicular, explore Lesser Town, then cross the bridge towards the final Christmas market.',
       rows=[
@@ -104,7 +114,8 @@ DAYS = [
        row('Wenceslas Square Christmas Market','Christmas market','walk from the Old Town end of the bridge',18,22,'Continue through the Old Town lanes to the lower part of Václavské náměstí for the second main Christmas market.',cover=('wenceslas-market',)),
       ], dinner='Evening: dinner near the lower end of Wenceslas Square, 5–10 min on foot, then approximately 3–10 min back to Jungmann Hotel depending on the restaurant. The hotel is only 2–5 min from the lower-square market area; no metro or car is needed. Pack tonight.',
       notes=[('Poor visibility or suspended funicular','Replace the tower with Strahov Library if the view is obscured or the funicular is not operating. Walk 5–7 min from Jungmann Hotel to Národní třída, take tram 22 to Pohořelec and walk to Strahov, approximately 35–50 min altogether. Allow 20–25 min downhill to Lesser Town for lunch. Standard library tickets offer doorway views into the halls, not access among the books.'),
-             ('Waldstein Garden','Closed in December. Petřín provides the outdoor park time instead.')]),
+             ('Waldstein Garden','Closed in December. Petřín provides the outdoor park time instead.')],
+      constraints=[('Church closing','St Nicholas Church lists Wednesday December opening until 17:00, with last entry at 16:45. Leave enough time for the interior after Petřín and lunch; last entry is not a recommended arrival target. Recheck any special-service restrictions near the date.','nicholas')]),
  dict(id='d7', date='2026-12-24', label='Thu · 24 Dec', title='Departure',
       intro='Flight home on 24 December: PRG 12:45 → TLV 17:35, local times. Confirmed ticket times; flight duration 3 h 50 min. Have breakfast and check out before the airport transfer.',
       rows=[row('Prague Airport Terminal 1','airport','Bolt, including pickup access and collection',45,65,
@@ -119,13 +130,12 @@ HOTEL = (
  'Confirm late arrival and access after a flight delay, breakfast availability and the early Christmas Eve checkout. Request a quiet room and confirm the legal Bolt pickup/drop-off point; pedestrian access restrictions may mean a short walk with the bags. Hotel payment, breakfast inclusion and cancellation conditions are those on your reservation, not assumed here.',
 )
 BOOKINGS = [
- ('When travel is confirmed and the December programme opens', 'Municipal House English tour', 'Reserve a Tuesday tour. Check both this and the Old Town Hall programme before paying; the two visits can exchange days if needed.', 'municipal'),
- ('When travel is confirmed and Sunday slots are available', 'Old Town Hall English tour and tower', 'Reserve a Sunday afternoon tour and a product including the historical interiors and tower. Leave generous margin after Troja, the return journey and lunch.', 'hall'),
+ ('When travel is confirmed and the December programme opens', 'Municipal House English tour', 'Reserve a Tuesday afternoon English tour with margin after the Jewish quarter, lunch and the walk. Check the published programme before paying; do not rely on swapping it with the Town Hall, whose guided-tour supplement is sold only on the day.', 'municipal'),
  ('1–3 days before departure home', 'Christmas Eve Bolt pickup', 'Check whether Bolt offers a scheduled ride for the hotel pickup and review its conditions; do not assume a reservation guarantees a driver. Otherwise request on the morning with the margin shown under Departure. Confirm the meeting point with the hotel and keep a reception-arranged taxi as backup.', None),
 ]
 MARKETS = [
- ('Old Town Square', 'The main tree, historic façades and flagship atmosphere.', '28 Nov 2026–6 Jan 2027', 'Saturday evening'),
- ('Wenceslas Square', 'The second main market, combined with the bridge and Old Town approach.', '28 Nov 2026–6 Jan 2027', 'Wednesday evening'),
+ ('Old Town Square', 'The main tree, historic façades and flagship atmosphere.', 'Guide sites report 28 Nov 2026–6 Jan 2027; organiser confirmation pending', 'Saturday evening'),
+ ('Wenceslas Square', 'The second main market, combined with the bridge and Old Town approach.', 'Guide sites report 28 Nov 2026–6 Jan 2027; organiser confirmation pending', 'Wednesday evening'),
 ]
 REQUIRED = {'old-square','castle','vitus','bridge','hall','clock',
             'petrin','petrin-tower','lesser-town','lobkowicz','municipal','spanish','jewish',

@@ -2,15 +2,15 @@
 from pathlib import Path
 from html import escape as e
 from urllib.parse import urlencode
-from content import DAYS, HOTEL, BOOKINGS, MARKETS, SOURCES, UPDATED, CZK_NIS, USD_NIS
+from content import DAYS, HOTEL, BOOKINGS, MARKETS, SOURCES, UPDATED, CZK_NIS
 
 ROOT = Path(__file__).resolve().parent
 
-def price(amount, currency='CZK', upper=None):
-    rate = CZK_NIS if currency == 'CZK' else USD_NIS
+def price(amount, upper=None):
+    rate = CZK_NIS
     original = f'{amount:,}' + (f'–{upper:,}' if upper is not None else '')
     converted = f'{round(amount*rate):,}' + (f'–{round(upper*rate):,}' if upper is not None else '')
-    return f'{currency} {original} (≈NIS {converted})'
+    return f'CZK {original} (≈NIS {converted})'
 
 def transfer(r):
     if not r['high']: return r['mode'] + '; no separate transfer'
@@ -35,6 +35,8 @@ def day_html(day, number):
         {f'<p class="note">{e(r["note"])}</p>' if r['note'] else ''}
         <div class="links"><a href="{e(maplink(r), quote=True)}">Map pin</a></div></div></li>''')
     notes = ''.join(block(t,p) for t,p in day['notes'])
+    notes += ''.join(f'<div class="info"><b>{e(t)}.</b> {e(p)} {link(s)}</div>'
+                     for t,p,s in day.get('constraints', []))
     dinner = f'<p class="dinner">{e(day["dinner"])}</p>' if day['dinner'] else ''
     badge = f'<div class="daynum" aria-label="Day {number}">{number}</div>' if number is not None else ''
     return f'''<article class="day" id="{day['id']}"><header class="day-head">{badge}
@@ -54,8 +56,8 @@ CAR = [
  f'Airport, each way: {price(450, upper=800)} per car.',
  'These are budgeting estimates for both of you together, not live quotes or caps. Check the app total before ordering; surge pricing can cost more.',
 ]
-ON_DAY = 'Buy the Castle circuit, Lobkowicz Palace, Jewish Town circuit, ordinary Troja garden admission, Petřín Tower and St Nicholas Church tickets there. Public transport is also bought as needed; the two markets need no admission ticket. On-site purchase may involve a queue, so check daily access before setting out.'
-FX_NOTE = f'NIS equivalents are approximate, rounded using CZK 1 ≈ NIS {CZK_NIS} and USD 1 ≈ NIS {USD_NIS}, checked {UPDATED}. December rates and card fees may differ.'
+ON_DAY = 'Buy the Castle circuit, Lobkowicz Palace, Jewish Town circuit, ordinary Troja garden admission, Petřín Tower and St Nicholas Church tickets there. At Old Town Hall, buy tower admission and the English Circuit A guided-tour supplement at the desk on Sunday, subject to availability; online tickets cover the tower only. Public transport is also bought as needed; the two markets need no admission ticket. On-site purchase may involve a queue, so check daily access before setting out.'
+FX_NOTE = f'NIS equivalents are approximate, rounded using CZK 1 ≈ NIS {CZK_NIS}, checked {UPDATED}. December rates and card fees may differ.'
 
 def build():
     nav = ''.join(f'<a href="#{d["id"]}">{e(d["label"])}</a>' for d in DAYS)
@@ -66,7 +68,7 @@ def build():
     transports = ''.join(f'<h3>{e(t)}</h3><p>{e(p)}</p>' for t,p in TRANSPORT)
     car = ''.join(f'<p>{e(p)}</p>' for p in CAR)
     flight_summary = 'Confirmed flights, all times local: 18 December, TLV 18:25 → PRG 21:35; 24 December, PRG 12:45 → TLV 17:35. Prague is one hour behind Israel on these dates. Check the issued tickets for baggage allowance and fare conditions.'
-    intro = 'Stops are listed in visiting order, without a daily timetable or visit durations. All hotel transfers use Jungmann Hotel, Jungmannovo náměstí 2. Transfer ranges include ordinary waits where indicated and are estimates, not measured routes. Enjoy a calm breakfast and a late-morning start; choose any booked tours to suit that pace. Departure day is the early-start exception.'
+    intro = 'Stops are listed in visiting order, without a daily timetable or visit durations. Separate access notes give closing times and ticket constraints, not a sightseeing schedule. All hotel transfers use Jungmann Hotel, Jungmannovo náměstí 2. Transfer ranges include ordinary waits where indicated and are estimates, not measured routes. Enjoy a calm breakfast and a late-morning start; choose any booked tours to suit that pace. Departure day is the early-start exception.'
     html = f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Prague, 18–24 December 2026: a route for two with transfer times, Troja Botanical Garden, two Christmas markets and shopping.">
 <title>Prague</title><style>{(ROOT/'style.css').read_text()}</style></head><body>
@@ -81,7 +83,7 @@ def build():
 <section id="transport"><h2>Getting around, and what it costs</h2><p class="lede">Take Bolt / Uber when it saves meaningful time. Walk the compact centre; use public transport where it is equally quick or more direct.</p><div class="panel">{transports}<p class="small">{link('fares')} · {link('pid')} · {link('funicular')}</p></div>
 <div class="panel"><h3>Public transport fares</h3><div class="table-scroll"><table><thead><tr><th scope="col">Validity</th><th scope="col">App / adult</th><th scope="col">App / two adults</th><th scope="col">Paper / adult</th></tr></thead><tbody>{fares}</tbody></table></div>
 <p class="small">Ticket validity is shown here, not a suggested visit duration. Petřín is included in 24-hour and 72-hour tickets, but not ordinary 30-minute or 90-minute tickets. A standalone funicular ride costs {e(price(90))} in the app or {e(price(100))} otherwise, per person, one way.</p>
-<h3>Car budgeting, per vehicle</h3>{car}<p class="small">{e(FX_NOTE)} {link('czk-rate')} · {link('usd-rate')}</p></div></section>
+<h3>Car budgeting, per vehicle</h3>{car}<p class="small">{e(FX_NOTE)} {link('czk-rate')}</p></div></section>
 <section id="book"><h2>Must book ahead, and when</h2><p class="lede">The short advance-booking list for this plan. Buy the other admission tickets there.</p><div class="panel">{bookings}</div><div class="panel"><h3>Everything else: buy there</h3><p>{e(ON_DAY)}</p></div></section>
 </main><footer class="footer"><div class="container">Prague · 18–24 December 2026</div></footer></body></html>'''
     (ROOT/'index.html').write_text('\n'.join(line.rstrip() for line in html.splitlines())+'\n', encoding='utf-8')
@@ -94,6 +96,8 @@ def build():
             if r['note']: md.append('  '+r['note'])
         if day['dinner']: md += ['',day['dinner']]
         md += [f'\n**{t}:** {p}' for t,p in day['notes']]
+        md += [f'\n**{t}:** {p} [{SOURCES[s][0]}]({SOURCES[s][1]})'
+               for t,p,s in day.get('constraints', [])]
         md.append('')
     md += ['## Your hotel','',f'### {HOTEL[0]}','',HOTEL[1],'',HOTEL[2],'','## The two Christmas markets','']
     md += [f'- {n}: {why} {dates}; {day}.' for n,why,dates,day in MARKETS]

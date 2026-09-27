@@ -20,6 +20,8 @@ Commit the regenerated `index.html` and `itinerary.md` with the sources. GitHub 
 
 ## Verification limits
 
-The page lists stops in order with transfer estimates, not a visit timetable. Flight times remain explicit. The validator checks sight coverage, transfer fields, requested removals, NIS conversion examples, internal anchors and basic markup. It does not certify visit timing, future opening hours, legal road access, queues, ticket availability or actual travel times. Check those against operators before travel. Exchange-rate equivalents are dated estimates, not December guarantees.
+The page lists stops in order with transfer estimates, not a visit timetable. Flight times remain explicit. Separate `constraints` entries contain sourced closing times and ticket/access conditions; clock times remain prohibited in sightseeing route rows, introductions and ordinary notes. The validator checks this separation, sight coverage, transfer fields, requested removals, NIS conversion examples, internal anchors and basic markup. It does not certify visit timing, future opening hours, legal road access, queues, ticket availability or actual travel times. Check those against operators before travel. Exchange-rate equivalents are dated estimates, not December guarantees.
+
+Old Town Hall English Circuit A supplements are bought on site on the day, not booked online. Municipal House remains the advance-booked attraction. Klausen Synagogue and the Ceremonial Hall are conditional extras, not guaranteed interiors; check current access before adding them to the core Jewish quarter route.
 
 The page contains no credentials, booking references or private contact details. The Portugal repository is separate and unchanged.

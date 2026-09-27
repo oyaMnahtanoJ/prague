@@ -2,6 +2,7 @@
 from pathlib import Path
 from datetime import datetime
 from html.parser import HTMLParser
+from html import escape
 import re
 from content import DAYS, REQUIRED, SOURCES, BASE, HOTEL, BOOKINGS
 
@@ -10,6 +11,17 @@ errors = []
 def check(test, message):
     if not test: errors.append(message)
 coverage=set()
+def sightseeing_has_clock(day):
+    """Operational constraints may contain times; route rows and prose may not."""
+    route = {key: value for key, value in day.items() if key != 'constraints'}
+    return bool(re.search(r'\b\d{1,2}:\d{2}\b', str(route)))
+
+check(not sightseeing_has_clock({'constraints': [('Closing', '16:00', 'castle')]}),
+      'Closing-time exception regression')
+check(sightseeing_has_clock({'rows': [{'text': 'Start at 11:00'}]}),
+      'Route clock-time detection regression')
+check(sightseeing_has_clock({'notes': [('Start', '11:00')]}),
+      'Ordinary note clock-time detection regression')
 for day in DAYS:
     check(datetime.fromisoformat(day['date']).strftime('%a') == day['label'][:3], f'{day["id"]}: weekday mismatch')
     rows=day['rows']
@@ -19,8 +31,13 @@ for day in DAYS:
         check(not {'time','visit','slot'} & r.keys(), f'Timetable field remains: {r["name"]}')
         coverage.update(r['cover'])
     if day['id'] not in ('d1','d7'):
-        check(not re.search(r'\b\d{1,2}:\d{2}\b',str(day)),f'{day["id"]}: sightseeing clock time remains')
-    print(f'{day["label"]}: {len(rows)} ordered stops; transfer times only')
+        check(not sightseeing_has_clock(day),f'{day["id"]}: sightseeing clock time remains')
+    for title, prose, source in day.get('constraints', []):
+        check(bool(title) and bool(prose) and source in SOURCES,
+              f'{day["id"]}: invalid access constraint or missing source')
+        for hour, minute in re.findall(r'\b(\d{1,2}):(\d{2})\b', prose):
+            check(int(hour) < 24 and int(minute) < 60, f'{day["id"]}: invalid constraint time')
+    print(f'{day["label"]}: {len(rows)} ordered stops; transfers plus separate access constraints')
 
 check(REQUIRED <= coverage, 'Missing sights: '+', '.join(sorted(REQUIRED-coverage)))
 check(len(DAYS)==7 and DAYS[0]['date']=='2026-12-18' and DAYS[-1]['date']=='2026-12-24','Date range')
@@ -67,6 +84,16 @@ check('TLV 18:25 → PRG 21:35' in DAYS[0]['intro'], 'Outbound ticket times chan
 check('PRG 12:45 → TLV 17:35' in DAYS[6]['intro'], 'Return ticket times changed')
 check(all('Confirmed ticket times' in DAYS[i]['intro'] for i in (0,6)), 'Flight confirmation missing')
 check(not any(t=='Flights and hotel' for _,t,_,_ in BOOKINGS), 'Booked hotel remains on must-book list')
+check(not any('Old Town Hall' in title for _,title,_,_ in BOOKINGS), 'Town Hall must not require advance booking')
+check('English Circuit A' in html and 'Online tickets cover the tower only' in html,
+      'Town Hall on-site ticket distinction missing')
+check('Klausen' in html and 'optional additions only if access is confirmed' in html,
+      'Conditional Jewish Museum extras missing')
+check('USD' not in html and 'USD' not in (ROOT/'itinerary.md').read_text(), 'Unused USD display remains')
+for day in DAYS:
+    for title, prose, source in day.get('constraints', []):
+        check(escape(prose) in html and prose in (ROOT/'itinerary.md').read_text(),
+              f'{day["id"]}: access constraint missing from generated documents')
 for name in ('index.html','itinerary.md','README.md'):
     document=(ROOT/name).read_text()
     for stale in ('Haštalsk','Dlouhá třída','hotel area','Supplied fare','choose the hotel','Where to stay','Provisional','provisional'):
@@ -75,7 +102,6 @@ check(DAYS[3]['rows'][0]['high']<=5, 'Shopping route still uses old hotel transf
 check('2–5 min' in DAYS[5]['dinner'], 'Market return not updated for Jungmann Hotel')
 from build import price
 check(price(100)=='CZK 100 (≈NIS 14)','CZK conversion regression')
-check(price(686,'USD')=='USD 686 (≈NIS 2,070)','USD conversion regression')
 check(price(450,upper=800)=='CZK 450–800 (≈NIS 64–113)','Range conversion regression')
 if errors:
     print('\n'.join('ERROR: '+x for x in errors)); raise SystemExit(1)

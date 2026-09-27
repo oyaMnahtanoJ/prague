@@ -2,7 +2,7 @@
 
 18–24 December 2026
 
-Stops are listed in visiting order, without a daily timetable or visit durations. All hotel transfers use Jungmann Hotel, Jungmannovo náměstí 2. Transfer ranges include ordinary waits where indicated and are estimates, not measured routes. Enjoy a calm breakfast and a late-morning start; choose any booked tours to suit that pace. Departure day is the early-start exception.
+Stops are listed in visiting order, without a daily timetable or visit durations. Separate access notes give closing times and ticket constraints, not a sightseeing schedule. All hotel transfers use Jungmann Hotel, Jungmannovo náměstí 2. Transfer ranges include ordinary waits where indicated and are estimates, not measured routes. Enjoy a calm breakfast and a late-morning start; choose any booked tours to suit that pace. Departure day is the early-start exception.
 
 Confirmed flights, all times local: 18 December, TLV 18:25 → PRG 21:35; 24 December, PRG 12:45 → TLV 17:35. Prague is one hour behind Israel on these dates. Check the issued tickets for baggage allowance and fare conditions.
 
@@ -42,11 +42,13 @@ Breakfast at leisure. Approach the Castle from the west, then work east through 
 
 Evening: choose dinner on the Old Town route towards Jungmann Hotel, about 5–10 min from the market, then roughly 5–10 min to the hotel depending on the restaurant. Directly from Old Town Square to the hotel: walk 8–12 min.
 
-**Saturday routing:** The Jewish Museum is closed on Saturdays. Saturday also avoids the cathedral’s later Sunday tourist opening.
+**Saturday routing:** The Jewish Museum is closed on Saturdays. Saturday also avoids the cathedral’s later Sunday tourist opening; the Castle complex itself is open on Sunday mornings.
+
+**Winter closing:** Castle circuit interiors close at 16:00; St Vitus Cathedral last entry is 15:40. Finish the circuit before the separately ticketed Lobkowicz Palace. Keep the approach and lunch compact so a leisurely breakfast does not consume the indoor visiting window. These are deadlines, not suggested arrival times. [Castle opening hours](https://www.hrad.cz/en/prague-castle-for-visitors/opening-hours)
 
 ## Day 2 · Sun · 20 Dec: Troja, Old Town Hall and the Clock
 
-Troja takes no more than half the day, including travel. Return directly to Old Town for lunch, the Town Hall interiors and the square; no hotel break is built in.
+Troja takes no more than half the day, including travel. Return directly to the Old Town Hall ticket desk before lunch, then arrange lunch and the tower around an available English interiors tour; no hotel break is built in.
 
 - **Fata Morgana, Prague Botanical Garden** (tropical greenhouse); Bolt / Uber, including collection and entry walk · 30–45 min.
   From Jungmann Hotel, use the app’s legal pickup point and go directly to the Fata Morgana entrance at Trojská 750/194. Focus on the greenhouse rather than trying to cover the entire garden.
@@ -54,18 +56,24 @@ Troja takes no more than half the day, including travel. Return directly to Old 
 - **Troja outdoor collections** (botanical garden / vineyard viewpoint); walk between garden sections · 10–15 min.
   Make one compact circuit through the ornamental garden towards St Claire’s Vineyard viewpoint. Skip distant collections; this is a short outdoor complement to the greenhouse.
   Leave through an open southern exit towards Kovárna for the car back to the centre.
-- **Lunch near Old Town Square** (meal); walk to pickup + Bolt / Uber + short walk · 30–45 min.
-  Return straight to the Old Town edge and walk to lunch near the square. Vehicles cannot drop you at every pedestrianised doorway.
+- **Old Town Hall ticket desk** (visitor service); walk to pickup + Bolt / Uber + short walk · 30–45 min.
+  Return straight to the Old Town edge and walk to the Town Hall desk before lunch. Ask for an available English Circuit A departure and buy the tower admission plus the guided-tour supplement. Vehicles cannot drop you at every pedestrianised doorway.
   Public transport is approximately 45–65 min. Keep the entire Troja outing within half a day, including both journeys; shorten the outdoor circuit first if delayed.
+- **Lunch near Old Town Square** (meal); walk · 3–5 min.
+  Choose somewhere near the square after confirming the tour departure. If the next suitable tour is soon, visit first and have lunch afterwards.
 - **Old Town Hall** (historic interiors / tower); walk + entry allowance · 5–10 min.
-  Visit the historical rooms on an English tour and go up the tower. Choose the appropriate combined ticket.
-  Reserve a Sunday afternoon tour with margin after the garden, transfer and lunch. If no suitable English tour is offered, exchange this block with Tuesday’s Municipal House visit, subject to both programmes.
+  Take English Circuit A for the chapel, historical rooms and underground, and visit the tower around that departure. Circuit B covers only the underground.
+  Online tickets cover the tower only; the guided-tour supplement is sold on site on the day. If no suitable English Circuit A departure remains, visit the tower and square, then check another day without displacing a booked Municipal House tour.
 - **Old Town Square and Týn** (historic square / church exterior); walk · 2–3 min.
   Explore Staroměstské náměstí and see the Church of Our Lady before Týn from outside. This is the architectural visit; Saturday is for the Christmas market.
 - **Astronomical Clock** (clock exterior); walk · 2–3 min.
   See the dial and façade. Catch the hourly procession if convenient; no need to wait for the next one just for the show.
 
 Evening: choose dinner towards Jungmann Hotel, approximately 5–10 min on foot, then another 5–10 min to the hotel depending on the restaurant. Directly from the Astronomical Clock to the hotel: walk 8–12 min.
+
+**Garden closing:** The outdoor collections and Fata Morgana close at 16:00 in December. The planned morning half-day leaves this margin; do not turn it into a full-day outing. [Garden information](https://www.botanicka.cz/pro-navstevniky/zakladni-informace/oteviraci-doba.html)
+
+**Town Hall tour availability:** Check the dated December English Circuit A programme near the trip. Current English departures do not guarantee a suitable Sunday afternoon place; confirm availability at the desk before lunch. [Old Town Hall tickets](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
 
 ## Day 3 · Mon · 21 Dec: Shopping
 
@@ -102,11 +110,17 @@ Give the Jewish quarter a substantial morning, then continue through Old Town to
   Continue through Old Town and east along Celetná to the Powder Gate.
 - **Obecní dům, Municipal House** (Art Nouveau interior tour); walk · 2–5 min.
   Take an English guided tour of the interiors.
-  Reserve an available English tour for Tuesday. If necessary, exchange this visit with Sunday’s Old Town Hall block rather than forcing unavailable slots.
+  Reserve a Tuesday afternoon English tour with enough margin after the Jewish quarter, lunch and the walk. If the published programme does not fit, reconsider the order before paying; do not assume this booked visit can later swap with Sunday’s walk-up Town Hall tour.
 
 Evening: dinner near Náměstí Republiky or along Na Příkopě towards the hotel, about 5–10 min on foot; then approximately 5–15 min to Jungmann Hotel depending on the restaurant. Directly from the Municipal House to the hotel: walk 12–16 min.
 
-**Jewish Museum circuit:** The Jewish Museum consists of several sites, not another building after the synagogues. The five sites above form the planned circuit.
+**Jewish Museum circuit:** The Jewish Museum consists of several sites, not another building after the synagogues. The five sites above form the planned core circuit. Klausen Synagogue and the Ceremonial Hall beside the cemetery exit are optional additions only if access is confirmed and there is time before the booked Municipal House tour. Their proximity saves walking, not visiting time.
+
+**Winter closing:** Museum sites close at 16:30; plan entry to the final museum site by 16:00 at the latest, earlier for an unhurried visit. The museum guarantees entry only until 30 minutes before closing and starts clearing sites 10 minutes before closing. [Jewish Museum visitor rules](https://c.jewishmuseum.cz/files/VisitorRulesoftheJMP_valid01.12.2025.pdf)
+
+**Old-New Synagogue:** The separately administered Old-New Synagogue currently lists winter closing at 17:00. Keep it in the morning route rather than relying on this later closing. [Jewish Town opening hours](https://www.jewishmuseum.cz/en/info/visit/opening-hours/)
+
+**Conditional museum extras:** The 2026 visitor rules describe Klausen as partially open for temporary exhibitions and anticipated the Ceremonial Hall reopening in the second half of 2026. The Hall’s own page still reports closure for renovation. Recheck both before the trip; ticket inclusion is not confirmation of access. [Ceremonial Hall access](https://www.jewishmuseum.cz/en/explore/sites/ceremonial-hall/)
 
 ## Day 5 · Wed · 23 Dec: Petřín, Lesser Town, books and Charles Bridge
 
@@ -136,6 +150,8 @@ Evening: dinner near the lower end of Wenceslas Square, 5–10 min on foot, then
 
 **Waldstein Garden:** Closed in December. Petřín provides the outdoor park time instead.
 
+**Church closing:** St Nicholas Church lists Wednesday December opening until 17:00, with last entry at 16:45. Leave enough time for the interior after Petřín and lunch; last entry is not a recommended arrival target. Recheck any special-service restrictions near the date. [St Nicholas opening hours](https://www.stnicholas.cz/en/tours/opening-hours/)
+
 ## Thu · 24 Dec: Departure
 
 Flight home on 24 December: PRG 12:45 → TLV 17:35, local times. Confirmed ticket times; flight duration 3 h 50 min. Have breakfast and check out before the airport transfer.
@@ -154,8 +170,8 @@ Confirm late arrival and access after a flight delay, breakfast availability and
 
 ## The two Christmas markets
 
-- Old Town Square: The main tree, historic façades and flagship atmosphere. 28 Nov 2026–6 Jan 2027; Saturday evening.
-- Wenceslas Square: The second main market, combined with the bridge and Old Town approach. 28 Nov 2026–6 Jan 2027; Wednesday evening.
+- Old Town Square: The main tree, historic façades and flagship atmosphere. Guide sites report 28 Nov 2026–6 Jan 2027; organiser confirmation pending; Saturday evening.
+- Wenceslas Square: The second main market, combined with the bridge and Old Town approach. Guide sites report 28 Nov 2026–6 Jan 2027; organiser confirmation pending; Wednesday evening.
 
 ## Transport and costs
 
@@ -181,16 +197,14 @@ Longer cross-city journey: CZK 200–400 (≈NIS 28–57) per car.
 Airport, each way: CZK 450–800 (≈NIS 64–113) per car.
 These are budgeting estimates for both of you together, not live quotes or caps. Check the app total before ordering; surge pricing can cost more.
 
-NIS equivalents are approximate, rounded using CZK 1 ≈ NIS 0.1413 and USD 1 ≈ NIS 3.017, checked 23 September 2026. December rates and card fees may differ.
+NIS equivalents are approximate, rounded using CZK 1 ≈ NIS 0.1413, checked 23 September 2026. December rates and card fees may differ.
 
 ## Must book ahead, and when
 
-- **When travel is confirmed and the December programme opens: Municipal House English tour.** Reserve a Tuesday tour. Check both this and the Old Town Hall programme before paying; the two visits can exchange days if needed.
+- **When travel is confirmed and the December programme opens: Municipal House English tour.** Reserve a Tuesday afternoon English tour with margin after the Jewish quarter, lunch and the walk. Check the published programme before paying; do not rely on swapping it with the Town Hall, whose guided-tour supplement is sold only on the day.
   [Book an English tour](https://www.obecnidum.cz/en/tours/)
-- **When travel is confirmed and Sunday slots are available: Old Town Hall English tour and tower.** Reserve a Sunday afternoon tour and a product including the historical interiors and tower. Leave generous margin after Troja, the return journey and lunch.
-  [Old Town Hall tickets](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
 - **1–3 days before departure home: Christmas Eve Bolt pickup.** Check whether Bolt offers a scheduled ride for the hotel pickup and review its conditions; do not assume a reservation guarantees a driver. Otherwise request on the morning with the margin shown under Departure. Confirm the meeting point with the hotel and keep a reception-arranged taxi as backup.
 
 ### Everything else: buy there
 
-Buy the Castle circuit, Lobkowicz Palace, Jewish Town circuit, ordinary Troja garden admission, Petřín Tower and St Nicholas Church tickets there. Public transport is also bought as needed; the two markets need no admission ticket. On-site purchase may involve a queue, so check daily access before setting out.
+Buy the Castle circuit, Lobkowicz Palace, Jewish Town circuit, ordinary Troja garden admission, Petřín Tower and St Nicholas Church tickets there. At Old Town Hall, buy tower admission and the English Circuit A guided-tour supplement at the desk on Sunday, subject to availability; online tickets cover the tower only. Public transport is also bought as needed; the two markets need no admission ticket. On-site purchase may involve a queue, so check daily access before setting out.
