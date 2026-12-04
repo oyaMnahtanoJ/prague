@@ -26,8 +26,8 @@ Known gaps as of 4 December 2026:
 
 - Prague Castle's Czech page and the cathedral's own site give St Vitus 9:00–17:00, last entry 16:40; the English castle page still says 16:00. The page shows the official times and plans entry by 15:40.
 - Old Town Hall's public Circuit A schedule ends at 11 December and Municipal House's public tour listing ends at 17 December, so the tour slots for 20 and 22 December are unpublished. The Tuesday order changes with the booked Municipal House slot; Old Town Hall supplements are bought on site on the day.
-- Cars may not enter Nádvorní or Trojská near the Troja garden without a district permit, taxis included, so the route uses the Bohnice entrance and a Zoo-side pickup on the way out. A pickup at any given point is not guaranteed.
-- 23 and 24 December run on PID holiday timetables, so no weekday frequency is promised.
+- Cars may not enter Nádvorní or Trojská near the Troja garden without a district permit, and no general taxi exception is published, so the route uses the Bohnice entrance and a Zoo-side pickup on the way out. A pickup at any given point is not guaranteed.
+- 23 December runs on the PID Christmas school-holiday timetable and 24 December on a Saturday or special one, so no weekday frequency is promised.
 
 Each attraction cites its operator source inline at the stop; some stops cite more than one. Municipal House remains the advance-booked attraction.
 

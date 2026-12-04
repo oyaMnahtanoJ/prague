@@ -84,7 +84,7 @@ for unwanted in ('id="sources"','class="stats"','class="time"','class="duration"
     check(unwanted not in html, f'Removed content remains: {unwanted}')
 check(sum(r['kind']==MARKET for d in DAYS for r in d['rows'])==2,'Must have two market stops')
 check('כשלוש שעות לפני ההמראה' in html,'Missing airport margin guidance')
-check('לא יותר מחצי יום' in html,'Missing Troja half-day limit')
+check('Troja בחצי יום' in html,'Missing Troja half-day planning target')
 check('hall' in {c for r in DAYS[2]['rows'] for c in r['cover']}, 'Old Town Hall not moved to Sunday')
 check('Jungmann Hotel' in BASE and 'Jungmannovo náměstí 2' in BASE, 'Wrong hotel routing base')
 check(DAYS[0]['rows'][0]['target']==BASE, 'Arrival map does not point to booked hotel')
