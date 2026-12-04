@@ -10,12 +10,12 @@ def price(amount, upper=None):
     rate = CZK_NIS
     original = f'{amount:,}' + (f'–{upper:,}' if upper is not None else '')
     converted = f'{round(amount*rate):,}' + (f'–{round(upper*rate):,}' if upper is not None else '')
-    return f'CZK {original} (≈NIS {converted})'
+    return f'{original} קורונות (כ-{converted} ₪)'
 
 def transfer(r):
-    if not r['high']: return r['mode'] + '; no separate transfer'
+    if not r['high']: return r['mode'] + '; ללא מעבר נפרד'
     span = str(r['low']) if r['low'] == r['high'] else f"{r['low']}–{r['high']}"
-    return f"{r['mode']} · {span} min"
+    return f"{r['mode']} · {span} דק׳"
 
 def link(key, label=None):
     title,url = SOURCES[key]
@@ -27,11 +27,11 @@ def maplink(r):
 def hours_html(r):
     if not r['hours']: return ''
     source = f' {link(r["src"])}' if r['src'] else ''
-    return f'<p class="hours"><b>Hours:</b> {e(r["hours"])}{source}</p>'
+    return f'<p class="hours"><b>שעות:</b> {e(r["hours"])}{source}</p>'
 
 def hours_md(r):
     source = f' [{SOURCES[r["src"]][0]}]({SOURCES[r["src"]][1]})' if r['src'] else ''
-    return f'  Hours: {r["hours"]}{source}'
+    return f'  שעות: {r["hours"]}{source}'
 
 def day_html(day, number):
     rows = []
@@ -39,28 +39,28 @@ def day_html(day, number):
         rows.append(f'''<li><div><span class="place">{e(r['name'])}</span> <span class="type">({e(r['kind'])})</span><br>
         <span class="transfer">{e(transfer(r))}</span>{hours_html(r)}<p class="detail">{e(r['text'])}</p>
         {f'<p class="note">{e(r["note"])}</p>' if r['note'] else ''}
-        <div class="links"><a href="{e(maplink(r), quote=True)}">Map pin</a></div></div></li>''')
+        <div class="links"><a href="{e(maplink(r), quote=True)}">מיקום במפה</a></div></div></li>''')
     dinner = f'<p class="dinner">{e(day["dinner"])}</p>' if day['dinner'] else ''
-    badge = f'<div class="daynum" aria-label="Day {number}">{number}</div>' if number is not None else ''
+    badge = f'<div class="daynum" aria-label="יום {number}">{number}</div>' if number is not None else ''
     return f'''<article class="day" id="{day['id']}"><header class="day-head">{badge}
     <div><div class="date">{e(day['label'])}</div><h2>{e(day['title'])}</h2></div></header>
     <p class="intro">{e(day['intro'])}</p><ol class="schedule">{''.join(rows)}</ol><div class="day-bottom">{dinner}</div></article>'''
 
 TRANSPORT = [
- ('Walk short hops; save time on longer ones', 'Walk short central hops, normally up to about 22 minutes, allowing more for hills. For longer journeys, compare Bolt / Uber with public transport door to door, including collection, walking, waits and any traffic. A meaningful time saving is worth paying for; public transport is not compulsory just because it is cheaper.'),
- ('Where cars make sense', 'Bolt is the chosen transfer for both airport journeys. Use Bolt / Uber for both Troja legs. For the Castle or other longer hops, use the live comparison: roughly 15–20 minutes saved is a useful practical guide, not a rigid rule. A car is not automatically quicker in the pedestrianised centre, and there is no reason to drive a short walk. No car hire is needed.'),
- ('Which tickets to buy', f'Use singles on walking-heavy days. On the Petřín day, a 24-hour app ticket costs {price(140)} per person and includes both funicular rides. A 72-hour app ticket costs {price(340)} per person; buy it only if you expect enough journeys to justify it.'),
- ('Airport journeys by Bolt', 'Allow 40–65 min from the arrivals pickup process to Jungmann Hotel after collecting bags, and 45–65 min from hotel pickup access to the departure terminal. These include collection and any short access walk; the drive itself is roughly 30–45 min. Follow the app’s airport meeting point and confirm legal vehicle access near the hotel. Select a car with enough luggage capacity; live traffic, collection and fare estimates override these planning ranges. Backup: trolleybus 59 between the terminal and Nádraží Veleslavín, then metro A to or from Můstek beside the hotel, about 40–50 min in all on a 90-minute ticket.'),
+ ('הליכה בקטעים קצרים, חיסכון בזמן בארוכים', 'הולכים ברגל בקטעים קצרים במרכז, בדרך כלל עד כ-22 דקות, ויותר כשיש עליות. בנסיעות ארוכות משווים Bolt / Uber מול תחבורה ציבורית מדלת לדלת, כולל איסוף, הליכה, המתנות ופקקים. חיסכון משמעותי בזמן שווה תשלום; לא חייבים תחבורה ציבורית רק כי היא זולה יותר.'),
+ ('מתי רכב משתלם', 'Bolt היא ההסעה שנבחרה לשתי הנסיעות לשדה התעופה. Bolt / Uber לשני הכיוונים של Troja. ל-Prague Castle ולקטעים ארוכים אחרים משווים בזמן אמת: חיסכון של כ-15–20 דקות הוא קו מנחה מעשי, לא כלל נוקשה. רכב לא בהכרח מהיר יותר במרכז, שרובו מדרחוב, ואין סיבה לנסוע במקום הליכה קצרה. אין צורך בהשכרת רכב.'),
+ ('אילו כרטיסים לקנות', f'בימים עם הרבה הליכה, כרטיסים בודדים. ביום של Petřín, כרטיס ל-24 שעות באפליקציה עולה {price(140)} לאדם וכולל את שתי הנסיעות בפוניקולר. כרטיס ל-72 שעות באפליקציה עולה {price(340)} לאדם; קונים אותו רק אם צפויות מספיק נסיעות.'),
+ ('נסיעות לשדה התעופה ב-Bolt', 'מחשבים 40–65 דק׳ מתחילת האיסוף בטרמינל ועד Jungmann Hotel, אחרי איסוף המזוודות, ו-45–65 דק׳ מהגישה לנקודת האיסוף במלון ועד טרמינל היציאה. הזמנים כוללים איסוף והליכה קצרה; הנסיעה עצמה כ-30–45 דק׳. הולכים לנקודת המפגש בשדה שמופיעה באפליקציה ומוודאים גישה מותרת לרכב ליד המלון. בוחרים רכב עם מספיק מקום למזוודות; תנועה, זמני איסוף ומחירים בזמן אמת גוברים על הטווחים האלה. גיבוי: טרוליבוס 59 בין הטרמינל ל-Nádraží Veleslavín, ומטרו A בינה לבין Můstek שליד המלון, בסך הכול כ-40–50 דק׳ בכרטיס ל-90 דקות.'),
 ]
-FARES = [('30 minutes',36,72,39),('90 minutes',46,92,50),('24 hours',140,280,150),('72 hours',340,680,350)]
+FARES = [('30 דקות',36,72,39),('90 דקות',46,92,50),('24 שעות',140,280,150),('72 שעות',340,680,350)]
 CAR = [
- f'Short central journey: {price(120, upper=250)} per car.',
- f'Longer cross-city journey: {price(200, upper=400)} per car.',
- f'Airport, each way: {price(450, upper=800)} per car.',
- 'These are budgeting estimates for both of you together, not live quotes or caps. Check the app total before ordering; surge pricing can cost more.',
+ f'נסיעה קצרה במרכז: {price(120, upper=250)} לרכב.',
+ f'נסיעה ארוכה בעיר: {price(200, upper=400)} לרכב.',
+ f'שדה התעופה, לכל כיוון: {price(450, upper=800)} לרכב.',
+ 'אלה הערכות תקציב לשניכם יחד, לא הצעות מחיר או תקרות. בדקו את הסכום באפליקציה לפני ההזמנה; בשעות עומס זה יכול לעלות יותר.',
 ]
-ON_DAY = 'Buy the Castle circuit, Lobkowicz Palace, Jewish Town circuit, ordinary Troja garden admission, Petřín Tower and St Nicholas Church tickets there. At Old Town Hall, buy tower admission and the English Circuit A guided-tour supplement at the desk on Sunday, subject to availability; online tickets cover the tower only. Public transport is also bought as needed; the two markets need no admission ticket. On-site purchase may involve a queue, so check daily access before setting out.'
-FX_NOTE = f'NIS equivalents are approximate, rounded using CZK 1 ≈ NIS {CZK_NIS}, checked {UPDATED}. December rates and card fees may differ.'
+ON_DAY = 'את הכרטיסים ל-Prague Castle, ל-Lobkowicz Palace, ל-Jewish Museum, לכניסה הרגילה לגן ב-Troja, ל-Petřín Tower ול-St Nicholas Church קונים במקום. ב-Old Town Hall קונים בקופה ביום ראשון כניסה למגדל ותוספת לסיור English Circuit A, בכפוף למקום; כרטיסים באונליין כוללים רק את המגדל. גם תחבורה ציבורית קונים לפי הצורך; לשני השווקים אין כניסה בתשלום. קנייה במקום עלולה לכלול תור, אז בדקו את הגישה באותו יום לפני היציאה.'
+FX_NOTE = f'הסכומים בשקלים משוערים, מעוגלים לפי 1 קורונה ≈ {CZK_NIS} ₪, נבדק ב-{UPDATED}. השער בדצמבר ועמלות הכרטיס עשויים להיות שונים.'
 
 def build():
     nav = ''.join(f'<a href="#{d["id"]}">{e(d["label"])}</a>' for d in DAYS)
@@ -70,29 +70,29 @@ def build():
     fares = ''.join('<tr><td>'+e(label)+'</td>'+''.join(f'<td>{e(price(x))}</td>' for x in values)+'</tr>' for label,*values in FARES)
     transports = ''.join(f'<h3>{e(t)}</h3><p>{e(p)}</p>' for t,p in TRANSPORT)
     car = ''.join(f'<p>{e(p)}</p>' for p in CAR)
-    flight_summary = 'Confirmed flights, all times local: 18 December, Smartwings QS1285, TLV 16:50 → PRG 20:00; 24 December, PRG 12:45 → TLV 17:35. Prague is one hour behind Israel on these dates. Check the issued tickets for baggage allowance and fare conditions.'
-    intro = 'Stops are listed in visiting order, without a daily timetable or visit durations. Each attraction shows its opening hours for that date; closing and last-entry times are deadlines, not suggested arrival times. All hotel transfers use Jungmann Hotel, Jungmannovo náměstí 2. Transfer ranges include ordinary waits where indicated and are estimates, not measured routes. Enjoy a calm breakfast and a late-morning start; choose any booked tours to suit that pace. Departure day is the early-start exception.'
-    html = f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Prague, 18–24 December 2026: a route for two with transfer times, Troja Botanical Garden, two Christmas markets and shopping.">
-<title>Prague</title><style>{(ROOT/'style.css').read_text()}</style></head><body>
-<a href="#itinerary" class="skip">Skip to itinerary</a>
-<header class="masthead container"><div class="eyebrow">18–24 December 2026</div><h1>Prague</h1>
-<div class="actions"><a href="itinerary.md">Plain-text itinerary</a><a href="https://github.com/oyaMnahtanoJ/prague">GitHub</a><button type="button" onclick="window.print()">Print / save PDF</button></div></header>
-<nav class="jump" aria-label="Jump to day or planning section"><div class="container">{nav}<a href="#stay">Stay</a><a href="#transport">Transport</a><a href="#book">Must book</a></div></nav>
-<main class="container" id="itinerary"><section aria-labelledby="week"><h2 id="week">The week at a glance</h2><div class="panel overview">{overview}</div><p class="small">{e(intro)}</p><p class="small">{e(flight_summary)}</p></section>
+    flight_summary = 'טיסות מאושרות, כל השעות מקומיות: 18 בדצמבר, Smartwings QS1285, TLV 16:50 → PRG 20:00; 24 בדצמבר, PRG 12:45 → TLV 17:35. פראג שעה אחת אחרי ישראל בתאריכים האלה. בדקו בכרטיסים את הכבודה ואת תנאי המחיר.'
+    intro = 'התחנות מופיעות לפי סדר הביקור, בלי לוח זמנים יומי ובלי משך ביקור. לכל אטרקציה מופיעות שעות הפתיחה שלה באותו תאריך; שעות סגירה וכניסה אחרונה הן מועד אחרון, לא שעת הגעה מומלצת. כל הנסיעות מהמלון יוצאות מ-Jungmann Hotel, Jungmannovo náměstí 2. טווחי הנסיעה כוללים המתנה רגילה היכן שמצוין, והם הערכות ולא מסלולים שנמדדו. ארוחת בוקר רגועה ויציאה בשעות הבוקר המאוחרות; בחרו סיורים מוזמנים שמתאימים לקצב הזה. יום החזרה הוא החריג שמתחיל מוקדם. שמות המקומות נשארו באותיות לטיניות, כמו בשלטים ובמפות.'
+    html = f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="פראג, 18–24 בדצמבר 2026: מסלול לזוג עם זמני נסיעה, הגן הבוטני ב-Troja, שני שווקי חג המולד ושופינג.">
+<title>פראג</title><style>{(ROOT/'style.css').read_text()}</style></head><body>
+<a href="#itinerary" class="skip">דילוג למסלול</a>
+<header class="masthead container"><div class="eyebrow">18–24 בדצמבר 2026</div><h1>פראג</h1>
+<div class="actions"><a href="itinerary.md">המסלול כטקסט פשוט</a><a href="https://github.com/oyaMnahtanoJ/prague">GitHub</a><button type="button" onclick="window.print()">הדפסה / שמירה כ-PDF</button></div></header>
+<nav class="jump" aria-label="מעבר ליום או לחלק בתכנון"><div class="container">{nav}<a href="#stay">מלון</a><a href="#transport">תחבורה</a><a href="#book">להזמין מראש</a></div></nav>
+<main class="container" id="itinerary"><section aria-labelledby="week"><h2 id="week">השבוע במבט אחד</h2><div class="panel overview">{overview}</div><p class="small">{e(intro)}</p><p class="small">{e(flight_summary)}</p></section>
 {''.join(day_html(d,i if 0 < i < len(DAYS)-1 else None) for i,d in enumerate(DAYS))}
-<section id="stay"><h2>Your hotel</h2><div class="panel"><h3>{e(HOTEL[0])}</h3><p>{e(HOTEL[1])}</p><p class="small">{e(HOTEL[2])}</p></div></section>
-<section id="markets"><h2>The two Christmas markets</h2><div class="grid">{markets}</div></section>
-<section id="transport"><h2>Getting around, and what it costs</h2><p class="lede">Take Bolt / Uber when it saves meaningful time. Walk the compact centre; use public transport where it is equally quick or more direct.</p><div class="panel">{transports}<p class="small">{link('fares')} · {link('pid')} · {link('airport-pt')} · {link('funicular')}</p></div>
-<div class="panel"><h3>Public transport fares</h3><div class="table-scroll"><table><thead><tr><th scope="col">Validity</th><th scope="col">App / adult</th><th scope="col">App / two adults</th><th scope="col">Paper / adult</th></tr></thead><tbody>{fares}</tbody></table></div>
-<p class="small">Ticket validity is shown here, not a suggested visit duration. Petřín is included in 24-hour and 72-hour tickets, but not ordinary 30-minute or 90-minute tickets. A standalone funicular ride costs {e(price(90))} in the app or {e(price(100))} otherwise, per person, one way.</p>
-<h3>Car budgeting, per vehicle</h3>{car}<p class="small">{e(FX_NOTE)} {link('czk-rate')}</p></div></section>
-<section id="book"><h2>Must book ahead, and when</h2><p class="lede">The short advance-booking list for this plan. Buy the other admission tickets there.</p><div class="panel">{bookings}</div><div class="panel"><h3>Everything else: buy there</h3><p>{e(ON_DAY)}</p></div></section>
-</main><footer class="footer"><div class="container">Prague · 18–24 December 2026</div></footer></body></html>'''
+<section id="stay"><h2>המלון שלכם</h2><div class="panel"><h3>{e(HOTEL[0])}</h3><p>{e(HOTEL[1])}</p><p class="small">{e(HOTEL[2])}</p></div></section>
+<section id="markets"><h2>שני שווקי חג המולד</h2><div class="grid">{markets}</div></section>
+<section id="transport"><h2>התניידות ועלויות</h2><p class="lede">Bolt / Uber כשזה חוסך זמן משמעותי. את המרכז הקומפקטי עוברים ברגל; תחבורה ציבורית כשהיא מהירה באותה מידה או ישירה יותר.</p><div class="panel">{transports}<p class="small">{link('fares')} · {link('pid')} · {link('airport-pt')} · {link('funicular')}</p></div>
+<div class="panel"><h3>מחירי תחבורה ציבורית</h3><div class="table-scroll"><table><thead><tr><th scope="col">תוקף</th><th scope="col">אפליקציה / מבוגר</th><th scope="col">אפליקציה / שני מבוגרים</th><th scope="col">נייר / מבוגר</th></tr></thead><tbody>{fares}</tbody></table></div>
+<p class="small">כאן מוצג תוקף הכרטיס, לא משך ביקור מומלץ. הפוניקולר ל-Petřín כלול בכרטיסים ל-24 ול-72 שעות, אבל לא בכרטיסים הרגילים ל-30 או ל-90 דקות. נסיעה בודדת בפוניקולר עולה {e(price(90))} באפליקציה או {e(price(100))} אחרת, לאדם, לכיוון אחד.</p>
+<h3>תקציב רכב, לנסיעה</h3>{car}<p class="small">{e(FX_NOTE)} {link('czk-rate')}</p></div></section>
+<section id="book"><h2>להזמין מראש, ומתי</h2><p class="lede">הרשימה הקצרה של מה שצריך להזמין מראש. את שאר הכרטיסים קונים במקום.</p><div class="panel">{bookings}</div><div class="panel"><h3>כל השאר: קונים במקום</h3><p>{e(ON_DAY)}</p></div></section>
+</main><footer class="footer"><div class="container">פראג · 18–24 בדצמבר 2026</div></footer></body></html>'''
     (ROOT/'index.html').write_text('\n'.join(line.rstrip() for line in html.splitlines())+'\n', encoding='utf-8')
-    md=['# Prague','','18–24 December 2026','',intro,'',flight_summary,'']
+    md=['# פראג','','18–24 בדצמבר 2026','',intro,'',flight_summary,'']
     for i,day in enumerate(DAYS):
-        prefix = f'Day {i} · ' if 0 < i < len(DAYS)-1 else ''
+        prefix = f'יום {i} · ' if 0 < i < len(DAYS)-1 else ''
         md += [f'## {prefix}{day["label"]}: {day["title"]}','',day['intro'],'']
         for r in day['rows']:
             md.append(f'- **{r["name"]}** ({r["kind"]}); {transfer(r)}.')
@@ -101,18 +101,18 @@ def build():
             if r['note']: md.append('  '+r['note'])
         if day['dinner']: md += ['',day['dinner']]
         md.append('')
-    md += ['## Your hotel','',f'### {HOTEL[0]}','',HOTEL[1],'',HOTEL[2],'','## The two Christmas markets','']
+    md += ['## המלון שלכם','',f'### {HOTEL[0]}','',HOTEL[1],'',HOTEL[2],'','## שני שווקי חג המולד','']
     md += [f'- {n}: {why} {dates}; {day}.' for n,why,dates,day in MARKETS]
-    md += ['','## Transport and costs','']
+    md += ['','## התניידות ועלויות','']
     for t,p in TRANSPORT: md += [f'**{t}:** {p}','']
-    md += ['| Validity | App / adult | App / two | Paper / adult |','| --- | --- | --- | --- |']
+    md += ['| תוקף | אפליקציה / מבוגר | אפליקציה / שניים | נייר / מבוגר |','| --- | --- | --- | --- |']
     md += ['| '+label+' | '+' | '.join(price(v) for v in values)+' |' for label,*values in FARES]
-    md += ['',f'Funicular one-way: {price(90)} in the app or {price(100)} otherwise, per person; included in 24-hour and 72-hour tickets.','']
-    md += CAR+['',FX_NOTE,'','## Must book ahead, and when','']
+    md += ['',f'פוניקולר, כיוון אחד: {price(90)} באפליקציה או {price(100)} אחרת, לאדם; כלול בכרטיסים ל-24 ול-72 שעות.','']
+    md += CAR+['',FX_NOTE,'','## להזמין מראש, ומתי','']
     for w,t,p,s in BOOKINGS:
         md += [f'- **{w}: {t}.** {p}']
         if s: md.append(f'  [{SOURCES[s][0]}]({SOURCES[s][1]})')
-    md += ['','### Everything else: buy there','',ON_DAY,'']
+    md += ['','### כל השאר: קונים במקום','',ON_DAY,'']
     (ROOT/'itinerary.md').write_text('\n'.join(md),encoding='utf-8')
     print('Built index.html and itinerary.md')
 

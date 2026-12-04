@@ -1,6 +1,6 @@
 # Prague
 
-Public planning itinerary for two, 18–24 December 2026.
+Public planning itinerary for two, 18–24 December 2026. The page is in Hebrew, right to left; place, street and venue names stay in Latin script so they match signs and maps.
 
 - [Live itinerary](https://oyamnahtanoj.github.io/prague/)
 - [Plain Markdown version](itinerary.md)
