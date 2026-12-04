@@ -22,6 +22,13 @@ Commit the regenerated `index.html` and `itinerary.md` with the sources. GitHub 
 
 The page lists stops in order with transfer estimates, not a visit timetable. Flight times remain explicit. Each attraction carries its own opening hours for the visit date, read from the operators on 4 December 2026, with closing and last-entry deadlines inline; clock times remain prohibited in route text and introductions. The validator checks that every attraction has hours, sight coverage, transfer fields, requested removals, NIS conversion examples, internal anchors and basic markup. It does not certify future opening hours, tour programmes not yet published, legal road access, queues, ticket availability or actual travel times. Check those against operators before travel. Exchange-rate equivalents are dated estimates, not December guarantees.
 
-Old Town Hall English Circuit A supplements are bought on site on the day, not booked online. Municipal House remains the advance-booked attraction.
+Known gaps as of 4 December 2026:
+
+- Prague Castle's Czech page and the cathedral's own site give St Vitus 9:00–17:00, last entry 16:40; the English castle page still says 16:00. The page shows the official times and plans entry by 15:40.
+- Old Town Hall's public Circuit A schedule ends at 11 December and Municipal House's public tour listing ends at 17 December, so the tour slots for 20 and 22 December are unpublished. The Tuesday order changes with the booked Municipal House slot; Old Town Hall supplements are bought on site on the day.
+- Cars may not enter Nádvorní or Trojská near the Troja garden without a district permit, taxis included, so the route uses the Bohnice entrance and a Zoo-side pickup on the way out. A pickup at any given point is not guaranteed.
+- 23 and 24 December run on PID holiday timetables, so no weekday frequency is promised.
+
+Each attraction cites its operator source inline at the stop; some stops cite more than one. Municipal House remains the advance-booked attraction.
 
 The page contains no credentials, booking references or private contact details. The Portugal repository is separate and unchanged.

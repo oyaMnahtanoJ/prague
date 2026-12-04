@@ -35,7 +35,9 @@ for day in DAYS:
         check(not {'time','visit','slot'} & r.keys(), f'Timetable field remains: {r["name"]}')
         if r['kind'] not in NO_HOURS:
             check(bool(r['hours']), f'Missing opening hours: {r["name"]}')
-        check(r['src'] is None or r['src'] in SOURCES, f'Unknown hours source: {r["name"]}')
+        check(isinstance(r['src'], tuple) and all(k in SOURCES for k in r['src']), f'Unknown hours source: {r["name"]}')
+        check(all(k in SOURCES for k in r['links']), f'Unknown stop link: {r["name"]}')
+        check(not re.search('Trojská|Nádvorní', r['target']+' '+r['mode']), f'Car route into restricted Troja streets: {r["name"]}')
         for hour, minute in re.findall(r'\b(\d{1,2}):(\d{2})\b', r['hours']):
             check(int(hour) < 24 and int(minute) < 60, f'Invalid opening time: {r["name"]}')
         check(not HEBREW.search(r['target']), f'Map target must use the Latin place name: {r["name"]}')
@@ -77,7 +79,7 @@ check('יום 0' not in html and 'יום 0' not in (ROOT/'itinerary.md').read_te
 departure=html.split('<article class="day" id="d7">',1)[1].split('</article>',1)[0]
 check('class="daynum"' not in departure and '<h2>חזרה הביתה</h2>' in departure, 'Departure must be unnumbered')
 check('יום 7' not in html and 'יום 7' not in (ROOT/'itinerary.md').read_text(), 'Stale departure day number')
-for unwanted in ('id="sources"','class="stats"','class="time"','class="duration"','Planning edition','Residence Agnes','Hotel Josef','Hotel Haštal','Charles University','Náměstí Míru','Náměstí Republiky Christmas Market','Kafka','Kampa','Na Kampě','Crystal Garden',
+for unwanted in ('id="sources"','class="stats"','class="time"','class="duration"','Planning edition','Residence Agnes','Hotel Josef','Hotel Haštal','Charles University','Náměstí Míru','Náměstí Republiky Christmas Market','Kafka','Kampa','Na Kampě','Crystal Garden','Křišťálová',
                  'Saturday routing','Winter closing','Waldstein','Strahov','Klausen','Ceremonial Hall','closed on Mondays','Jewish Museum is closed on Saturdays'):
     check(unwanted not in html, f'Removed content remains: {unwanted}')
 check(sum(r['kind']==MARKET for d in DAYS for r in d['rows'])==2,'Must have two market stops')
@@ -111,6 +113,27 @@ check('2–5 דק׳' in DAYS[5]['dinner'], 'Market return not updated for Jungma
 outside = {r['name'] for d in DAYS for r in d['rows'] if 'מבחוץ' in r['hours']}
 for name in ('Archbishop Palace, Schwarzenberg Palace, Šternberk Palace','Celetná ו-Powder Tower','National Theatre'):
     check(name in outside, f'Outside-only sight missing: {name}')
+def stop(day, name):
+    return next(r for r in day['rows'] if r['name']==name)
+def order(day):
+    return [r['name'] for r in day['rows']]
+fata = stop(DAYS[2], 'Fata Morgana, Prague Botanical Garden')
+check('Bohnice' in fata['mode'] and 'Bohnice' in fata['text'], 'Fata Morgana must start from the Bohnice entrance')
+check('15:30' in fata['hours'], 'Fata Morgana last entry missing')
+vitus = stop(DAYS[1], 'St Vitus Cathedral')
+check(all(t in vitus['hours'] for t in ('17:00','16:40','15:40')), 'Cathedral official hours and cautious cutoff missing')
+check({'castle-cs','cathedral'} <= set(vitus['src']), 'Cathedral hours must cite the Czech castle page and the cathedral site')
+check('23:15' in stop(DAYS[2], 'LEVELS (רשות)')['hours'], 'LEVELS last entry missing')
+tue = order(DAYS[4])
+check(tue.index('Old Jewish Cemetery') == tue.index('Pinkas Synagogue')+1, 'Pinkas and the Old Jewish Cemetery must be a pair')
+josefov = [n for n in tue if n in ('Pinkas Synagogue','Old Jewish Cemetery','Maisel Synagogue','Spanish Synagogue','Old-New Synagogue')]
+check(josefov[-1]=='Old-New Synagogue' and tue.index('Old-New Synagogue') > tue.index('Obecní dům, Municipal House'),
+      'Old-New must come last, after the Municipal House tour')
+wed = order(DAYS[5])
+check(wed.index('St Nicholas Church, Malá Strana') < wed.index('ארוחת צהריים ליד Malostranské náměstí'), 'St Nicholas must come before Wednesday lunch')
+check('60 שניות' in html, 'PID ticket activation lead time missing')
+check('כדי לדעת מה השעה בפראג, מפחיתים שעה אחת מהשעה בישראל' in html, 'Time-zone sentence missing')
+check('PRG' in DAYS[6]['intro'] and 'QS' not in DAYS[6]['intro'], 'Return flight number must not be inferred')
 from build import price
 check(price(100)=='100 קורונות (כ-14 ₪)','CZK conversion regression')
 check(price(450,upper=800)=='450–800 קורונות (כ-64–113 ₪)','Range conversion regression')
