@@ -80,7 +80,7 @@ def build():
     flight_summary = 'טיסות מאושרות, כל השעות מקומיות: 18 בדצמבר, Smartwings QS1285, TLV 16:50 → PRG 20:00; 24 בדצמבר, PRG 12:45 → TLV 17:35. כדי לדעת מה השעה בפראג, מפחיתים שעה אחת מהשעה בישראל. בדקו בכרטיסים את הכבודה ואת תנאי המחיר.'
     intro = f'התחנות מופיעות לפי סדר הביקור, בלי לוח זמנים יומי ובלי משך ביקור. לכל אטרקציה מופיעות שעות הפתיחה שלה באותו תאריך; שעות סגירה וכניסה אחרונה הן מועד אחרון, לא שעת הגעה מומלצת. כל הנסיעות מהמלון יוצאות מ-Jungmann Hotel, Jungmannovo náměstí 2. טווחי הנסיעה כוללים המתנה רגילה היכן שמצוין, והם הערכות ולא מסלולים שנמדדו. ארוחת בוקר רגועה ויציאה בשעות הבוקר המאוחרות; בחרו סיורים מוזמנים שמתאימים לקצב הזה. יום החזרה הוא החריג שמתחיל מוקדם. שעות הפתיחה נבדקו באתרי המפעילים ב-{CHECKED}; בדקו שוב לפני היציאה. שמות המקומות נשארו באותיות לטיניות, כמו בשלטים ובמפות.'
     html = f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="פראג, 18–24 בדצמבר 2026: מסלול לזוג עם זמני נסיעה: Prague Castle ו-Malá Strana, הגן הבוטני ב-Troja, Vyšehrad ו-Westfield Chodov, Old Town ו-Municipal House, Petřín והרובע היהודי, ושני שווקי חג המולד.">
+<meta name="description" content="פראג, 18–24 בדצמבר 2026: מסלול לזוג עם זמני נסיעה: Prague Castle ו-Malá Strana, הגן הבוטני ב-Troja, Vyšehrad ו-Westfield Chodov, Petřín, Old Town, הרובע היהודי ו-Municipal House, ביקור קצר ב-Palladium, ושני שווקי חג המולד.">
 <title>פראג</title><style>{(ROOT/'style.css').read_text()}</style></head><body>
 <a href="#itinerary" class="skip">דילוג למסלול</a>
 <header class="masthead container"><div class="eyebrow">18–24 בדצמבר 2026</div><h1>פראג</h1>

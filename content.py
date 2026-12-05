@@ -34,6 +34,8 @@ SOURCES = {
  'sunset': ('זריחה ושקיעה בפראג, דצמבר 2026', 'https://www.timeanddate.com/sun/czech-republic/prague?month=12&year=2026'),
  'lobkowicz': ('Lobkowicz Palace', 'https://www.lobkowicz.cz/en/lobkowicz-palace'),
  'lobkowicz-audio': ('המדריך הקולי', 'https://www.lobkowicz.cz/en/audio-guide'),
+ 'palladium': ('שעות Palladium', 'https://www.palladiumpraha.cz/en/opening-hours'),
+ 'palladium-23': ('Palladium ב-23 בדצמבר', 'https://www.palladiumpraha.cz/en/opening-hours/2026-12-23'),
  'markets': ('מארגני שווקי חג המולד', 'https://trhypraha.cz/trhy/seznam-trhu/vanocni-trhy-2026'),
  'westfield': ('שעות החג של Westfield Chodov', 'https://www.westfield.com/cz/czech-republic/chodov/novinky/vanocni-oteviraci-doba/140639'),
  'petrin-tower': ('Petřín Tower', 'https://prague.eu/en/objevujte/petrin-tower-petrinska-rozhledna'),
@@ -78,6 +80,7 @@ HOURS = {
  'Petřín Tower': ('המגדל 10:00–18:00. הפוניקולר בדרך כלל 7:00–22:15, כל 10 דק׳.', ('petrin-tower','funicular')),
  'Charles Bridge': ('פתוח 24 שעות.', None),
  'הרובע היהודי: Jewish Town of Prague': ('אתרי Jewish Museum ובית הקברות 9:00–16:30, כניסה מובטחת עד 16:00; Old-New Synagogue 9:00–17:00. ב-22 בדצמבר שעות רגילות; השעות המקוצרות לחג הן ב-24 בדצמבר. לפי המוזיאון, העומס הגדול בין 11:00 ל-15:00.', ('jewish-hours','jewish-rules')),
+ 'Palladium': ('בדרך כלל: חנויות קטנות 9:00–22:00, חנויות גדולות 9:00–21:00, מסעדות ובתי קפה 8:00–22:00. ב-23 בדצמבר, לפי לוח המפעיל: החנויות 9:00–21:00, המסעדות ובתי הקפה 8:00–22:00.', ('palladium','palladium-23')),
  'שוק חג המולד ב-Wenceslas Square': ('כל יום 10:00–22:00 (28 בנובמבר 2026–6 בינואר 2027).', 'markets'),
 }
 
@@ -153,7 +156,7 @@ DAYS = [
       ], back='חזרה: מ-Old Town Square ל-Jungmann Hotel 8–12 דק׳ הליכה.',
       ),
  dict(id='d4', date='2026-12-21', label='שני · 21 בדצמבר', title='Vyšehrad ו-Westfield Chodov',
-      intro='מתחילים ב-Vyšehrad באור יום, ומשם מטרו C ישיר ל-Westfield Chodov לשאר היום, כולל ארוחת הצהריים. זה הקניון היחיד בטיול.',
+      intro='מתחילים ב-Vyšehrad באור יום, ומשם מטרו C ישיר ל-Westfield Chodov לשאר היום, כולל ארוחת הצהריים. זה הקניון המרכזי של הטיול; ביום רביעי יש רק ביקור קצר ב-Palladium.',
       rows=[
        row('Vyšehrad','מבצר / חומות / תצפית לנהר','Bolt לחניה שלפני Táborská brána + הליכה',25,35,
            'ביקור באור יום בשטח המבצר: החומות עם התצפית על הנהר, Basilica of Sts Peter and Paul מבחוץ ובית הקברות שבו קבורים דבוז׳אק ומוכה. נכנסים ברגל דרך Táborská brána ו-Leopoldova brána, ובסוף יוצאים שוב דרך Táborská brána לתחנת המטרו Vyšehrad, כ-10 דק׳ הליכה.',
@@ -193,8 +196,8 @@ DAYS = [
            target='Na Příkopě Prague'),
       ], back='חזרה: מ-Můstek 2–4 דק׳ הליכה ל-Jungmann Hotel.',
       ),
- dict(id='d6', date='2026-12-23', label='רביעי · 23 בדצמבר', title='Troja ושוק חג המולד ב-Wenceslas Square',
-      intro='בוקר רגוע, ואז Troja ב-Bolt: מגיעים ל-Fata Morgana סביב הצהריים, ואחריה הגנים הפתוחים באור יום. המטרה: Troja בחצי יום, כולל הנסיעות. בחזרה ארוחת צהריים מאוחרת ליד המלון, ובערב שוק חג המולד ב-Wenceslas Square.',
+ dict(id='d6', date='2026-12-23', label='רביעי · 23 בדצמבר', title='Troja, Palladium ושוק חג המולד ב-Wenceslas Square',
+      intro='בוקר רגוע, ואז Troja ב-Bolt: מגיעים ל-Fata Morgana סביב הצהריים, ואחריה הגנים הפתוחים באור יום. המטרה: Troja בחצי יום, כולל הנסיעות. בחזרה Bolt ישר ל-Náměstí Republiky: ארוחת צהריים מאוחרת באזור, ביקור קצר ב-Palladium, ובערב, כתחנה אחרונה, שוק חג המולד ב-Wenceslas Square.',
       rows=[
        row('Fata Morgana, Prague Botanical Garden','חממה טרופית','Bolt לחניון Zoo Praha ב-Pod Havránkou + הליכה',40,55,
            'מזמינים Bolt מנקודת איסוף מותרת ליד המלון לחניון של Zoo Praha ברחוב Pod Havránkou, שהגן עצמו ממליץ עליו, והולכים משם ברגל לכניסה של Fata Morgana ב-Trojská 750/194, לפי השילוט. ההליכה כ-15–20 דק׳ (הערכה), חלקה בעלייה. יוצאים מהמלון כך שמגיעים לחממה סביב הצהריים, ומתחילים בה.',
@@ -204,12 +207,15 @@ DAYS = [
            'מהחממה עוברים בגשרון להולכי רגל, המעבר היחיד בין שני החלקים, וממשיכים במדרון Stráň ובגן הנוי עד התצפית של St Claire’s Vineyard. ביקור ממוקד באור יום, ויציאה בצד של Kovárna.',
            'כרטיס אחד לחממה ולגנים. אחרי שיוצאים מהמתחם דרך אחת היציאות, אי אפשר להיכנס שוב באותו הכרטיס.',
            target='St. Clare Vineyard Prague Botanical Garden Troja',links=('troja-move',)),
-       row('ארוחת צהריים מאוחרת ליד Wenceslas Square',MEAL,'הליכה מ-Kovárna + Bolt + הליכה',30,45,
-           'מהיציאה ליד Kovárna הולכים 5–10 דק׳ לאורך U Trojského zámku לצד של Zoo Praha, ומזמינים Bolt מנקודה מותרת שם, למשל ליד החניון ב-Pod Havránkou; לא ב-Nádvorní ולא בתחנת האוטובוס. יורדים בנקודת הורדה מותרת ליד המלון ואוכלים באזור.',
-           'גיבוי בתחבורה ציבורית: מ-Kovárna אוטובוס 112 או 234, כ-9 דק׳ ל-Nádraží Holešovice, ומשם מטרו C ישיר ל-Muzeum, בראש Wenceslas Square; גם האוטובוס הזה לפי לוח חופשת חג המולד.',
-           target='Václavské náměstí Prague'),
-       row('שוק חג המולד ב-Wenceslas Square',MARKET,'הליכה',2,5,
-           'החלק התחתון של Václavské náměstí, שוק חג המולד הגדול השני, ממש ליד המלון.',
+       row('ארוחת צהריים מאוחרת ליד Náměstí Republiky',MEAL,'הליכה מ-Kovárna + Bolt + הליכה',30,45,
+           'מהיציאה ליד Kovárna הולכים 5–10 דק׳ לאורך U Trojského zámku לצד של Zoo Praha, ומזמינים Bolt מנקודה מותרת שם, למשל ליד החניון ב-Pod Havránkou; לא ב-Nádvorní ולא בתחנת האוטובוס. יורדים בנקודת הורדה מותרת ליד Palladium ב-Náměstí Republiky, בלי לעבור במלון, ואוכלים באזור או בקומות המזון של Palladium, מתי שנוח.',
+           'גיבוי בתחבורה ציבורית: מ-Kovárna אוטובוס 112 או 234, כ-9 דק׳ ל-Nádraží Holešovice, ומשם מטרו C ל-Florenc ומטרו B תחנה אחת ל-Náměstí Republiky; ב-23 בדצמבר לפי לוח חופשת חג המולד.',
+           target='Náměstí Republiky Prague'),
+       row('Palladium','קניון מקורה, ביקור קצר','הליכה',1,3,
+           'ביקור קצר של כ-45–60 דק׳ בקניון המקורה ב-Náměstí Republiky, בלי שעת התחלה קבועה. הקניון המרכזי של הטיול הוא Westfield Chodov ביום שני; כאן רק עצירה קצרה בחום.',
+           target='Palladium Náměstí Republiky 1 Prague'),
+       row('שוק חג המולד ב-Wenceslas Square',MARKET,'הליכה דרך Panská ו-Jindřišská',12,15,
+           'מ-Palladium חוצים את Náměstí Republiky, עוברים רק את הקצה המזרחי של Na Příkopě כדי להיכנס ל-Panská, ממשיכים ב-Jindřišská עד Václavské náměstí ויורדים לחלק התחתון, לשוק חג המולד הגדול השני. זו התחנה האחרונה של היום, ממש ליד המלון.',
            target='Wenceslas Square Christmas Market, Prague',cover=('wenceslas-market',)),
       ], back='חזרה: מהשוק ב-Wenceslas Square ל-Jungmann Hotel 2–5 דק׳ הליכה; לא צריך מטרו או רכב. אורזים הערב.',
       ),
@@ -233,7 +239,7 @@ BOOKINGS = [
 ]
 MARKETS = [
  ('Old Town Square', 'העץ הגדול, החזיתות ההיסטוריות והאווירה המרכזית.', '28 בנובמבר 2026–6 בינואר 2027, כל יום 10:00–22:00 (לפי המארגנים)', 'ראשון בערב, אחרי Charles Bridge ו-Old Town Hall'),
- ('Wenceslas Square', 'השוק הגדול השני, ממש ליד המלון, בערב אחרי Troja.', '28 בנובמבר 2026–6 בינואר 2027, כל יום 10:00–22:00 (לפי המארגנים)', 'רביעי בערב'),
+ ('Wenceslas Square', 'השוק הגדול השני, ממש ליד המלון, בערב אחרי Troja ו-Palladium.', '28 בנובמבר 2026–6 בינואר 2027, כל יום 10:00–22:00 (לפי המארגנים)', 'רביעי בערב'),
 ]
 REQUIRED = {'old-square','castle','vitus','bridge','hall','clock',
             'petrin','petrin-tower','lesser-town','lobkowicz','municipal','holocaust','vysehrad','chodov','orient',
