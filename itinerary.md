@@ -55,7 +55,7 @@
 
 ## יום 2 · ראשון · 20 בדצמבר: Petřín, Charles Bridge ו-Old Town Square
 
-בוקר רגוע, ואז יום אחד ממערב למזרח: בפוניקולר למגדל ב-Petřín ובחזרה בו ל-Újezd, הליכה ברחובות Malá Strana בלי עצירת ביקור (הרובע היה בשבת), Charles Bridge מזרחה, ארוחת צהריים גמישה, Old Town Hall, ובערב שוק חג המולד ב-Old Town Square עם Astronomical Clock ו-Týn. המגדל של Old Town Hall והשוק הם העוגנים של אחר הצהריים.
+בוקר רגוע, ואז יום אחד ממערב למזרח: בפוניקולר למגדל ב-Petřín ובחזרה בו ל-Újezd, הליכה ברחובות Malá Strana בלי עצירת ביקור (הרובע היה בשבת), Charles Bridge מזרחה, ארוחת צהריים גמישה, Old Town Hall, Astronomical Clock ו-Týn מבחוץ, ובערב, כתחנה אחרונה, שוק חג המולד ב-Old Town Square. המגדל של Old Town Hall והשוק הם העוגנים של אחר הצהריים.
 
 - **National Theatre** (תיאטרון, מבחוץ בלבד); הליכה מ-Jungmann Hotel · 8–12 דק׳.
   שעות: מבחוץ בלבד.
@@ -73,15 +73,15 @@
   שעות: כל יום 9:00–20:00, גם המגדל; 20 בדצמבר יום רגיל, ושעות החג מתחילות ב-24 בדצמבר. לוח סיורי Circuit A מתפרסם בעמוד של Old Town Hall. [Old Town Hall](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
   בקופה בקומת הקרקע קונים כניסה למגדל, ותוספת לסיור English Circuit A רק אם יש סיור באנגלית בשעה שמתאימה: הקפלה, החדרים ההיסטוריים והמרתפים. Circuit B כולל רק את המרתפים. מהמגדל, בדמדומים, רואים את השוק המואר בכיכר.
   כרטיסים באונליין כוללים רק את המגדל; התוספת לסיור נמכרת במקום באותו יום, בכפוף למקום. אם אין סיור מתאים, מבקרים במגדל בלבד.
-- **שוק חג המולד ב-Old Town Square** (שוק חג המולד); הליכה · 1–3 דק׳.
-  שעות: כל יום 10:00–22:00 (28 בנובמבר 2026–6 בינואר 2027). [מארגני שווקי חג המולד](https://trhypraha.cz/trhy/seznam-trhu/vanocni-trhy-2026)
-  העץ הגדול, הדוכנים והחזיתות המוארות ב-Staroměstské náměstí. זה ערב השוק הראשון; השני ב-Wenceslas Square ביום רביעי.
-- **Old Town Square ו-Týn** (כיכר היסטורית / כנסייה מבחוץ); על הכיכר; ללא מעבר נפרד.
+- **Astronomical Clock** (השעון מבחוץ); הליכה סביב הבניין · 1–2 דק׳.
+  שעות: תהלוכה בכל שעה עגולה, 8:00–23:00. [Old Town Hall](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
+  השעון על הקיר של Old Town Hall, שבו הייתם; רואים את לוח השעון ואת החזית. אם יוצא, תופסים את התהלוכה בשעה עגולה; לא צריך לחכות לה במיוחד.
+- **Old Town Square ו-Týn** (כיכר היסטורית / כנסייה מבחוץ); הליכה על הכיכר · 1–2 דק׳.
   שעות: כיכר פתוחה; Týn מבחוץ.
   מסתובבים ב-Staroměstské náměstí ורואים את Church of Our Lady before Týn מבחוץ.
-- **Astronomical Clock** (השעון מבחוץ); הליכה · 2–3 דק׳.
-  שעות: תהלוכה בכל שעה עגולה, 8:00–23:00. [Old Town Hall](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
-  רואים את לוח השעון ואת החזית. אם יוצא, תופסים את התהלוכה בשעה עגולה; לא צריך לחכות לה במיוחד.
+- **שוק חג המולד ב-Old Town Square** (שוק חג המולד); על הכיכר; ללא מעבר נפרד.
+  שעות: כל יום 10:00–22:00 (28 בנובמבר 2026–6 בינואר 2027). [מארגני שווקי חג המולד](https://trhypraha.cz/trhy/seznam-trhu/vanocni-trhy-2026)
+  התחנה האחרונה של היום: העץ הגדול, הדוכנים והחזיתות המוארות ב-Staroměstské náměstí. זה ערב השוק הראשון; השני ב-Wenceslas Square ביום רביעי.
 
 חזרה: מ-Old Town Square ל-Jungmann Hotel 8–12 דק׳ הליכה.
 
