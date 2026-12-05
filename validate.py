@@ -79,7 +79,7 @@ check('יום 0' not in html and 'יום 0' not in (ROOT/'itinerary.md').read_te
 departure=html.split('<article class="day" id="d7">',1)[1].split('</article>',1)[0]
 check('class="daynum"' not in departure and '<h2>חזרה הביתה</h2>' in departure, 'Departure must be unnumbered')
 check('יום 7' not in html and 'יום 7' not in (ROOT/'itinerary.md').read_text(), 'Stale departure day number')
-for unwanted in ('id="sources"','class="stats"','class="time"','class="duration"','Planning edition','Residence Agnes','Hotel Josef','Hotel Haštal','Charles University','Náměstí Míru','Náměstí Republiky Christmas Market','Kampa','Na Kampě','Crystal Garden','Křišťálová','9801','Luxor','Smíchovská','Bell #','ארוחת ערב','נשנוש','class="dinner"',
+for unwanted in ('id="sources"','class="stats"','class="time"','class="duration"','Planning edition','Residence Agnes','Hotel Josef','Hotel Haštal','Charles University','Náměstí Míru','Náměstí Republiky Christmas Market','Kampa','Na Kampě','Crystal Garden','Křišťálová','Palladium','9801','Luxor','Smíchovská','Bell #','ארוחת ערב','נשנוש','class="dinner"',
                  'Saturday routing','Winter closing','Waldstein','Strahov','closed on Mondays','Jewish Museum is closed on Saturdays',
                  'LEVELS','levelsprague','Shakespeare','shakes.cz','Uber'):
     check(unwanted not in html, f'Removed content remains: {unwanted}')
@@ -119,13 +119,7 @@ def stop(day, name):
 def order(day):
     return [r['name'] for r in day['rows']]
 fata = stop(DAYS[5], 'Fata Morgana, Prague Botanical Garden')
-check(order(DAYS[5])==['Fata Morgana, Prague Botanical Garden','הגנים הפתוחים ב-Troja','ארוחת צהריים מאוחרת ליד Náměstí Republiky','Palladium','שוק חג המולד ב-Wenceslas Square'], 'Wednesday must be Troja, late lunch, Palladium, then the Wenceslas Square market last')
-pall = stop(DAYS[5], 'Palladium')
-check('45–60' in pall['text'] and '23 בדצמבר' in pall['hours'] and 'בדרך כלל' in pall['hours'] and {'palladium','palladium-23'} <= set(pall['src']), 'Palladium short visit or regular/23 December hours missing')
-check('Panská' in stop(DAYS[5], 'שוק חג המולד ב-Wenceslas Square')['mode'] and 'Jindřišská' in stop(DAYS[5], 'שוק חג המולד ב-Wenceslas Square')['mode'], 'Palladium to Wenceslas walk must use Panská and Jindřišská')
-check('הקניון היחיד' not in html and 'Palladium' in DAYS[3]['intro'], 'Stale only-mall wording')
-malls = [(d['id'], r['name']) for d in DAYS for r in d['rows'] if 'קניון' in r['kind']]
-check(malls==[('d4','Westfield Chodov'),('d6','Palladium')], 'Chodov Monday and the short Palladium visit Wednesday must be the only malls')
+check(order(DAYS[5])==['Fata Morgana, Prague Botanical Garden','הגנים הפתוחים ב-Troja','ארוחת צהריים מאוחרת ליד Wenceslas Square','שוק חג המולד ב-Wenceslas Square'], 'Wednesday must be Troja, then the Wenceslas Square market')
 check('סביב הצהריים' in fata['text'] and '23 בדצמבר' in fata['note'] and 'pid-calendar' in fata['links'], 'Wednesday Troja timing or 23 December fallback timetable missing')
 check('23 בדצמבר' in stop(DAYS[5], 'הגנים הפתוחים ב-Troja')['hours'] and '16:03' in stop(DAYS[5], 'הגנים הפתוחים ב-Troja')['hours'], 'Troja Wednesday hours or sunset missing')
 check(not any('רשות' in r['name'] or 'רשות' in r['kind'] for d in DAYS for r in d['rows'] if r['kind']==MARKET or 'Troja' in r['name'] or 'Fata' in r['name']), 'Troja and markets must not be optional')
@@ -133,7 +127,7 @@ check('Bolt' in fata['mode'] and 'Pod Havránkou' in fata['mode'] and 'troja-zoo
 check('234' in fata['note'] and 'Botanická zahrada Troja' in fata['note'] and 'bus234' in fata['links'], 'Troja transit fallback missing')
 garden = stop(DAYS[5], 'הגנים הפתוחים ב-Troja')
 check('רשות' not in garden['name'] and 'רק אם יש זמן' not in garden['text'], 'Troja outdoor gardens must be a regular stop')
-back_troja = stop(DAYS[5], 'ארוחת צהריים מאוחרת ליד Náměstí Republiky')
+back_troja = stop(DAYS[5], 'ארוחת צהריים מאוחרת ליד Wenceslas Square')
 check('Kovárna' in back_troja['mode'] and 'Bolt' in back_troja['mode'] and 'Pod Havránkou' in back_troja['text'] and '112' in back_troja['note'], 'Troja return must leave via Kovárna to a Zoo-side Bolt pickup, with the bus fallback')
 check(order(DAYS[2])[-4:]==['Old Town Hall','Astronomical Clock','Old Town Square ו-Týn','שוק חג המולד ב-Old Town Square'], 'Sunday must run Old Town Hall, the Clock, Týn, then the Old Town Square market last')
 check(not any(r['kind']==MARKET for r in DAYS[1]['rows']), 'Saturday market must move to Sunday')
