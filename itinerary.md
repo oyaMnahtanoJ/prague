@@ -120,7 +120,7 @@
 - **Na Příkopě** (רחוב קניות); הליכה · 1–2 דק׳.
   שעות: רחוב פתוח; שעות החנויות משתנות לפי חנות.
   מ-Náměstí Republiky, ליד Powder Tower, לאורך Na Příkopě עד Můstek. זה קטע הקניות היחיד ברחוב בטיול.
-  בסדר ההפוך, מ-Old Town Hall הולכים כ-5–8 דק׳ ל-Můstek ועוברים את Na Příkopě לכיוון Náměstí Republiky ובחזרה.
+  בסדר ההפוך, מ-Old Town Hall חוזרים ל-Náměstí Republiky מאחורי Týn ודרך Rybná, כ-8–10 דק׳, ועוברים את Na Příkopě פעם אחת מערבה עד Můstek ו-Jungmann Hotel.
 
 חזרה: מ-Můstek 2–4 דק׳ הליכה ל-Jungmann Hotel.
 

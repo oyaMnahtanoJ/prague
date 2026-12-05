@@ -177,7 +177,7 @@ DAYS = [
            'הסיור קובע את סדר היום. עם סיור מוקדם מתחילים כאן, ממשיכים ב-Celetná ל-Grand Café Orient ול-Old Town Hall, ומסיימים ב-Na Příkopě. אם אין סיור באנגלית או שהכול מלא: רואים את המבנה מבחוץ.',cover=('municipal',)),
        row('Na Příkopě','רחוב קניות','הליכה',1,2,
            'מ-Náměstí Republiky, ליד Powder Tower, לאורך Na Příkopě עד Můstek. זה קטע הקניות היחיד ברחוב בטיול.',
-           'בסדר ההפוך, מ-Old Town Hall הולכים כ-5–8 דק׳ ל-Můstek ועוברים את Na Příkopě לכיוון Náměstí Republiky ובחזרה.',target='Na Příkopě Prague'),
+           'בסדר ההפוך, מ-Old Town Hall חוזרים ל-Náměstí Republiky מאחורי Týn ודרך Rybná, כ-8–10 דק׳, ועוברים את Na Příkopě פעם אחת מערבה עד Můstek ו-Jungmann Hotel.',target='Na Příkopě Prague'),
       ], back='חזרה: מ-Můstek 2–4 דק׳ הליכה ל-Jungmann Hotel.',
       ),
  dict(id='d6', date='2026-12-23', label='רביעי · 23 בדצמבר', title='Petřín, Charles Bridge והרובע היהודי',

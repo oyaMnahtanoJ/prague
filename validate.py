@@ -163,6 +163,7 @@ check('600 קורונות (כ-85 ₪)' in text and 'שלושה ימי פתיחה
 check({'janasova','jachymka','academy','kafka','jewish-admission'} <= set(quarter['links']) and {'jewish-hours','jewish-rules'} <= set(quarter['src']), 'Jewish Quarter sources missing')
 check('16:00' in quarter['hours'] and '17:00' in quarter['hours'], 'Jewish Quarter last admission or Old-New hours missing')
 check('9:00–21:00' in stop(DAYS[4], 'Grand Café Orient')['hours'], 'Grand Café Orient operator hours missing')
+check('Rybná' in stop(DAYS[4], 'Na Příkopě')['note'] and 'ובחזרה' not in stop(DAYS[4], 'Na Příkopě')['note'], 'Na Příkopě must be one westbound pass in the early-tour order')
 check('מוקדם' in DAYS[4]['intro'] and 'מבחוץ' in stop(DAYS[4], 'Obecní dům, Municipal House')['note'], 'Municipal House slot order or exterior fallback missing')
 check(not any('(רשות)' in r['name'] for d in DAYS[3:5] for r in d['rows']), 'Monday and Tuesday stops must be regular')
 check('22' in stop(DAYS[1], 'Hradčanské náměstí')['mode'] and '22' in DAYS[1]['back'], 'Saturday direct tram 22 legs missing')
