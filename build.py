@@ -44,18 +44,18 @@ def day_html(day, number):
     rows = []
     for r in day['rows']:
         rows.append(f'''<li><div><span class="place">{e(r['name'])}</span> <span class="type">({e(r['kind'])})</span><br>
-        <span class="transfer">{e(transfer(r))}</span>{hours_html(r)}<p class="detail">{e(r['text'])}</p>
+        <span class="transfer">{e(transfer(r))}</span>{hours_html(r)}<p class="detail">{e(r['text']).replace(chr(10), '<br>')}</p>
         {f'<p class="note">{e(r["note"])}</p>' if r['note'] else ''}
         <div class="links"><a href="{e(maplink(r), quote=True)}">מיקום במפה</a>{extra_links(r)}</div></div></li>''')
-    dinner = f'<p class="dinner">{e(day["dinner"])}</p>' if day['dinner'] else ''
+    back = f'<p class="return">{e(day["back"])}</p>' if day['back'] else ''
     badge = f'<div class="daynum" aria-label="יום {number}">{number}</div>' if number is not None else ''
     return f'''<article class="day" id="{day['id']}"><header class="day-head">{badge}
     <div><div class="date">{e(day['label'])}</div><h2>{e(day['title'])}</h2></div></header>
-    <p class="intro">{e(day['intro'])}</p><ol class="schedule">{''.join(rows)}</ol><div class="day-bottom">{dinner}</div></article>'''
+    <p class="intro">{e(day['intro'])}</p><ol class="schedule">{''.join(rows)}</ol><div class="day-bottom">{back}</div></article>'''
 
 TRANSPORT = [
  ('הליכה בקטעים קצרים, חיסכון בזמן בארוכים', 'הולכים ברגל בקטעים קצרים במרכז, בדרך כלל עד כ-22 דקות, ויותר כשיש עליות. בנסיעות ארוכות משווים Bolt / Uber מול תחבורה ציבורית מדלת לדלת, כולל איסוף, הליכה, המתנות ופקקים. חיסכון משמעותי בזמן שווה תשלום; לא חייבים תחבורה ציבורית רק כי היא זולה יותר.'),
- ('מתי רכב משתלם', 'Bolt היא ההסעה שנבחרה לשתי הנסיעות לשדה התעופה. Bolt / Uber לשני הכיוונים של Troja. ל-Prague Castle ולקטעים ארוכים אחרים משווים בזמן אמת: חיסכון של כ-15–20 דקות הוא קו מנחה מעשי, לא כלל נוקשה. רכב לא בהכרח מהיר יותר במרכז, שרובו מדרחוב, ואין סיבה לנסוע במקום הליכה קצרה. אין צורך בהשכרת רכב.'),
+ ('מתי רכב משתלם', 'Bolt היא ההסעה שנבחרה לשתי הנסיעות לשדה התעופה. ל-Troja בחשמלית ובאוטובוס בשני הכיוונים; Bolt / Uber רק לנקודת הורדה חוקית ורק אם זה מהיר בבירור. ל-Prague Castle ולקטעים ארוכים אחרים משווים בזמן אמת: חיסכון של כ-15–20 דקות הוא קו מנחה מעשי, לא כלל נוקשה. רכב לא בהכרח מהיר יותר במרכז, שרובו מדרחוב, ואין סיבה לנסוע במקום הליכה קצרה. אין צורך בהשכרת רכב.'),
  ('אילו כרטיסים לקנות', f'בימים עם הרבה הליכה, כרטיסים בודדים. ביום של Petřín, כרטיס ל-24 שעות באפליקציה עולה {price(140)} לאדם וכולל את שתי הנסיעות בפוניקולר. כרטיס ל-72 שעות באפליקציה עולה {price(340)} לאדם; קונים אותו רק אם צפויות מספיק נסיעות.'),
  ('נסיעות לשדה התעופה ב-Bolt', 'מחשבים 40–65 דק׳ מתחילת האיסוף בטרמינל ועד Jungmann Hotel, אחרי איסוף המזוודות, ו-45–65 דק׳ מהגישה לנקודת האיסוף במלון ועד טרמינל היציאה. הזמנים כוללים איסוף והליכה קצרה; הנסיעה עצמה כ-30–45 דק׳. הולכים לנקודת המפגש בשדה שמופיעה באפליקציה ומוודאים גישה מותרת לרכב ליד המלון. בוחרים רכב עם מספיק מקום למזוודות; תנועה, זמני איסוף ומחירים בזמן אמת גוברים על הטווחים האלה. גיבוי: טרוליבוס 59 בין הטרמינל ל-Nádraží Veleslavín, ומטרו A בינה לבין Můstek שליד המלון, בסך הכול כ-40–50 דק׳ בכרטיס ל-90 דקות. כרטיס באפליקציה צריך להפעיל לפחות 60 שניות לפני העלייה לרכב או לפני הכניסה לאזור התשלום במטרו.'),
 ]
@@ -66,7 +66,7 @@ CAR = [
  f'שדה התעופה, לכל כיוון: {price(450, upper=800)} לרכב.',
  'אלה הערכות תקציב לשניכם יחד, לא הצעות מחיר או תקרות. בדקו את הסכום באפליקציה לפני ההזמנה; בשעות עומס זה יכול לעלות יותר.',
 ]
-ON_DAY = 'את הכרטיסים ל-Prague Castle, ל-Lobkowicz Palace, לכניסה הרגילה לגן ב-Troja, ל-Petřín Tower ול-St Nicholas Church קונים במקום. ב-Old Town Hall קונים בקופה ביום ראשון כניסה למגדל ותוספת לסיור English Circuit A, בכפוף למקום; כרטיסים באונליין כוללים רק את המגדל. גם תחבורה ציבורית קונים לפי הצורך; לשני השווקים, ל-Vyšehrad ולאבני הזיכרון ב-Josefov אין כניסה בתשלום. קנייה במקום עלולה לכלול תור, אז בדקו את הגישה באותו יום לפני היציאה.'
+ON_DAY = 'את הכרטיסים ל-Prague Castle, ל-Lobkowicz Palace, ל-Jewish Museum (כרטיס אחד לכל האתרים), לכניסה הרגילה לגן ב-Troja, ל-Petřín Tower ול-St Nicholas Church קונים במקום. ב-Old Town Hall קונים בקופה ביום ראשון כניסה למגדל ותוספת לסיור English Circuit A, בכפוף למקום; כרטיסים באונליין כוללים רק את המגדל. גם תחבורה ציבורית קונים לפי הצורך; לשני השווקים ול-Vyšehrad אין כניסה בתשלום. קנייה במקום עלולה לכלול תור, אז בדקו את הגישה באותו יום לפני היציאה.'
 FX_NOTE = f'הסכומים בשקלים משוערים, מעוגלים לפי 1 קורונה ≈ {CZK_NIS} ₪, נבדק ב-{UPDATED}. השער בדצמבר ועמלות הכרטיס עשויים להיות שונים.'
 
 def build():
@@ -80,7 +80,7 @@ def build():
     flight_summary = 'טיסות מאושרות, כל השעות מקומיות: 18 בדצמבר, Smartwings QS1285, TLV 16:50 → PRG 20:00; 24 בדצמבר, PRG 12:45 → TLV 17:35. כדי לדעת מה השעה בפראג, מפחיתים שעה אחת מהשעה בישראל. בדקו בכרטיסים את הכבודה ואת תנאי המחיר.'
     intro = f'התחנות מופיעות לפי סדר הביקור, בלי לוח זמנים יומי ובלי משך ביקור. לכל אטרקציה מופיעות שעות הפתיחה שלה באותו תאריך; שעות סגירה וכניסה אחרונה הן מועד אחרון, לא שעת הגעה מומלצת. כל הנסיעות מהמלון יוצאות מ-Jungmann Hotel, Jungmannovo náměstí 2. טווחי הנסיעה כוללים המתנה רגילה היכן שמצוין, והם הערכות ולא מסלולים שנמדדו. ארוחת בוקר רגועה ויציאה בשעות הבוקר המאוחרות; בחרו סיורים מוזמנים שמתאימים לקצב הזה. יום החזרה הוא החריג שמתחיל מוקדם. שעות הפתיחה נבדקו באתרי המפעילים ב-{CHECKED}; בדקו שוב לפני היציאה. שמות המקומות נשארו באותיות לטיניות, כמו בשלטים ובמפות.'
     html = f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="פראג, 18–24 בדצמבר 2026: מסלול לזוג עם זמני נסיעה, הגן הבוטני ב-Troja, שני שווקי חג המולד, ערב ב-LEVELS, יום ב-Westfield Chodov וערב קניות ב-Na Příkopě.">
+<meta name="description" content="פראג, 18–24 בדצמבר 2026: מסלול לזוג עם זמני נסיעה, הגן הבוטני ב-Troja, הרובע היהודי, שני שווקי חג המולד, ערב ב-LEVELS, יום ב-Westfield Chodov וערב קניות ב-Na Příkopě.">
 <title>פראג</title><style>{(ROOT/'style.css').read_text()}</style></head><body>
 <a href="#itinerary" class="skip">דילוג למסלול</a>
 <header class="masthead container"><div class="eyebrow">18–24 בדצמבר 2026</div><h1>פראג</h1>
@@ -104,10 +104,10 @@ def build():
         for r in day['rows']:
             md.append(f'- **{r["name"]}** ({r["kind"]}); {transfer(r)}.')
             if r['hours']: md.append(hours_md(r))
-            md.append(f'  {r["text"]}')
+            md.append('  ' + r['text'].replace(chr(10), chr(10) + '  '))
             if r['note']: md.append('  '+r['note'])
             if r['links']: md.append('  '+' · '.join(md_link(k) for k in r['links']))
-        if day['dinner']: md += ['',day['dinner']]
+        if day['back']: md += ['',day['back']]
         md.append('')
     md += ['## המלון שלכם','',f'### {HOTEL[0]}','',HOTEL[1],'',HOTEL[2],'','## שני שווקי חג המולד','']
     md += [f'- {n}: {why} {dates}; {day}.' for n,why,dates,day in MARKETS]

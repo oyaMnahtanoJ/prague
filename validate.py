@@ -79,8 +79,8 @@ check('יום 0' not in html and 'יום 0' not in (ROOT/'itinerary.md').read_te
 departure=html.split('<article class="day" id="d7">',1)[1].split('</article>',1)[0]
 check('class="daynum"' not in departure and '<h2>חזרה הביתה</h2>' in departure, 'Departure must be unnumbered')
 check('יום 7' not in html and 'יום 7' not in (ROOT/'itinerary.md').read_text(), 'Stale departure day number')
-for unwanted in ('id="sources"','class="stats"','class="time"','class="duration"','Planning edition','Residence Agnes','Hotel Josef','Hotel Haštal','Charles University','Náměstí Míru','Náměstí Republiky Christmas Market','Kafka','Kampa','Na Kampě','Crystal Garden','Křišťálová','Palladium','9801','Luxor','Synagogue','Old Jewish Cemetery','Jewish Museum','Smíchovská',
-                 'Saturday routing','Winter closing','Waldstein','Strahov','Klausen','Ceremonial Hall','closed on Mondays','Jewish Museum is closed on Saturdays'):
+for unwanted in ('id="sources"','class="stats"','class="time"','class="duration"','Planning edition','Residence Agnes','Hotel Josef','Hotel Haštal','Charles University','Náměstí Míru','Náměstí Republiky Christmas Market','Kampa','Na Kampě','Crystal Garden','Křišťálová','Palladium','9801','Luxor','Smíchovská','Bell #','ארוחת ערב','נשנוש','class="dinner"',
+                 'Saturday routing','Winter closing','Waldstein','Strahov','closed on Mondays','Jewish Museum is closed on Saturdays'):
     check(unwanted not in html, f'Removed content remains: {unwanted}')
 check(sum(r['kind']==MARKET for d in DAYS for r in d['rows'])==2,'Must have two market stops')
 check('כשלוש שעות לפני ההמראה' in html,'Missing airport margin guidance')
@@ -108,7 +108,9 @@ for name in ('index.html','itinerary.md','README.md'):
     for stale in ('Haštalsk','Dlouhá třída','hotel area','Supplied fare','choose the hotel','Where to stay','Provisional','provisional'):
         check(stale not in document, f'Stale hotel or flight wording in {name}: {stale}')
 check('lobkowicz' in DAYS[3]['rows'][0]['cover'], 'Lobkowicz must open the Monday route')
-check('2–5 דק׳' in DAYS[5]['dinner'], 'Market return not updated for Jungmann Hotel')
+check('2–5 דק׳' in DAYS[5]['back'] and 'אורזים' in DAYS[5]['back'], 'Wednesday market return and packing note missing')
+check(all(not any(k=='dinner' for k in d) for d in DAYS), 'Dinner field must stay removed')
+check(all(DAYS[i]['back'].startswith('חזרה:') for i in (1,2,5)), 'Return-to-hotel lines missing on Saturday, Sunday or Wednesday')
 outside = {r['name'] for d in DAYS for r in d['rows'] if 'מבחוץ' in r['hours']}
 for name in ('Archbishop Palace, Schwarzenberg Palace, Šternberk Palace','Powder Tower','National Theatre'):
     check(name in outside, f'Outside-only sight missing: {name}')
@@ -117,7 +119,11 @@ def stop(day, name):
 def order(day):
     return [r['name'] for r in day['rows']]
 fata = stop(DAYS[2], 'Fata Morgana, Prague Botanical Garden')
-check('Bohnice' in fata['mode'] and 'Bohnice' in fata['text'], 'Fata Morgana must start from the Bohnice entrance')
+check('234' in fata['mode'] and 'Botanická zahrada Troja' in fata['text'] and 'bus234' in fata['links'], 'Fata Morgana must be reached by bus 234 to Botanická zahrada Troja')
+garden = stop(DAYS[2], 'הגנים הפתוחים ב-Troja')
+check('רשות' not in garden['name'] and 'רק אם יש זמן' not in garden['text'], 'Troja outdoor gardens must be a regular stop')
+check(order(DAYS[2]).index('הגנים הפתוחים ב-Troja') == order(DAYS[2]).index('Fata Morgana, Prague Botanical Garden')+1, 'Outdoor gardens must follow the greenhouse')
+check('Kovárna' in stop(DAYS[2], 'ארוחת צהריים ליד Old Town Square')['mode'], 'Troja return must leave via Kovárna')
 check('15:30' in fata['hours'], 'Fata Morgana last entry missing')
 vitus = stop(DAYS[1], 'St Vitus Cathedral')
 check(all(t in vitus['hours'] for t in ('17:00','16:40','15:40')), 'Cathedral official hours and cautious cutoff missing')
@@ -126,15 +132,29 @@ check('23:15' in stop(DAYS[2], 'LEVELS')['hours'] and order(DAYS[2])[-1]=='LEVEL
 check(order(DAYS[3])==['Lobkowicz Palace','Westfield Chodov'], 'Monday must be Lobkowicz, then Westfield Chodov for the rest of the day')
 check('9:00–21:00' in stop(DAYS[3], 'Westfield Chodov')['hours'] and 'westfield' in stop(DAYS[3], 'Westfield Chodov')['src'], 'Westfield dated holiday hours missing')
 tue = order(DAYS[4])
-check(tue[0]=='Vyšehrad' and tue[-1]=='Na Příkopě', 'Tuesday must open at Vyšehrad and end on Na Příkopě')
+check(tue[:2]==['הרובע היהודי: Jewish Town of Prague','Vyšehrad'] and tue[-1]=='Na Příkopě', 'Tuesday must open with the Jewish Quarter, then Vyšehrad, and end on Na Příkopě')
 shopping = [(d['id'], r['name']) for d in DAYS for r in d['rows'] if r['kind']=='רחוב קניות']
 check(shopping==[('d5','Na Příkopě')], 'Na Příkopě on Tuesday must be the only street-shopping stop')
-jachymka = stop(DAYS[4], 'Jáchymova 3: Jáchymka ו-Stolperstein של Max Eckstein')
-check({'jachymka','academy'} <= set(jachymka['src']) and 'Max Eckstein' in jachymka['text'], 'Jáchymka and Eckstein sources missing')
-check('janasova' in stop(DAYS[4], 'Maiselova 3: Stolperstein של Blanka Janášová')['src'], 'Janášová source missing')
+quarter = stop(DAYS[4], 'הרובע היהודי: Jewish Town of Prague')
+check(not any('Synagogue' in r['name'] or 'Cemetery' in r['name'] for d in DAYS for r in d['rows']), 'Jewish Quarter sites must stay in one row')
+for site in ('Kafka’s birthplace','High Synagogue','Jewish Town Hall','Klausen Synagogue','Maisel Synagogue','Pinkas Synagogue','Spanish Synagogue','Old Jewish Cemetery','Old-New Synagogue','Ceremonial Hall'):
+    check(site in quarter['text'], f'Jewish Quarter row missing {site}')
+for site in ('Maisel Synagogue','Pinkas Synagogue','Old Jewish Cemetery','Old-New Synagogue','Spanish Synagogue'):
+    check(re.search(re.escape(site)+r'[^.]{0,4}בפנים', quarter['text']), f'Ticketed interior not marked inside: {site}')
+for site in ('Kafka’s birthplace','Klausen Synagogue','Ceremonial Hall','Jewish Town Hall','High Synagogue'):
+    seg = quarter['text'][quarter['text'].index(site)-80:quarter['text'].index(site)+120]
+    check('מבחוץ' in seg, f'Non-ticketed site not marked outside: {site}')
+text = quarter['text']
+check(all(f'{n}. {site}' in text for n, site in ((1,'Kafka’s birthplace'),(3,'Maisel Synagogue'),(4,'Pinkas Synagogue'),(5,'Old Jewish Cemetery'),(7,'Old-New Synagogue'),(8,'Spanish Synagogue'))), 'Jewish Quarter walking order changed')
+check('Terezín' in text and 'Pinkas ובית הקברות קודמים' in quarter['note'], 'Pinkas memorial and cemetery priority missing')
+check('600 קורונות (כ-85 ₪)' in text and 'שלושה ימי פתיחה' in text and '2–3 שעות' in text, 'Jewish Quarter ticket facts missing')
+check({'janasova','jachymka','academy','kafka','jewish-admission'} <= set(quarter['links']) and {'jewish-hours','jewish-rules'} <= set(quarter['src']), 'Jewish Quarter sources missing')
+check('16:00' in quarter['hours'] and '17:00' in quarter['hours'], 'Jewish Quarter last admission or Old-New hours missing')
+check('17' in stop(DAYS[4], 'Vyšehrad')['mode'] and 'Výtoň' in stop(DAYS[4], 'Vyšehrad')['note'], 'Vyšehrad tram 17 approach missing')
 check('9:00–21:00' in stop(DAYS[4], 'Grand Café Orient')['hours'], 'Grand Café Orient operator hours missing')
 check(all(w in DAYS[4]['intro'] for w in ('מאוחר','באמצע היום','מוקדם','מבחוץ')), 'Municipal House slot branches missing')
 check(not any('(רשות)' in r['name'] for d in DAYS[3:5] for r in d['rows']), 'Monday and Tuesday stops must be regular')
+check('Pražský hrad' in stop(DAYS[3], 'Lobkowicz Palace')['note'] and 'מטרו A' in stop(DAYS[3], 'Lobkowicz Palace')['mode'], 'Monday stair default or tram 22 alternative missing')
 wed = order(DAYS[5])
 check(wed.index('St Nicholas Church, Malá Strana') < wed.index('ארוחת צהריים ליד Malostranské náměstí'), 'St Nicholas must come before Wednesday lunch')
 check('60 שניות' in html, 'PID ticket activation lead time missing')

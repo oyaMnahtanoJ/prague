@@ -12,10 +12,8 @@
 
 - **Jungmann Hotel** (מלון); Bolt, כולל איסוף והליכה קצרה למלון · 40–65 דק׳.
   אחרי ביקורת הגבולות ואיסוף המזוודות, הזמינו Bolt לכתובת Jungmannovo náměstí 2. לכו לנקודת האיסוף שמופיעה באפליקציה; עמדת המוניות הרשמית של שדה התעופה היא לא בהכרח נקודת המפגש של Bolt. הנסיעה עצמה כ-30–45 דק׳, ועוד זמן לאיסוף ולהליכה קצרה מנקודת הורדה מותרת.
-  הטווח מתחיל אחרי איסוף המזוודות, לא מרגע הנחיתה. אשרו מול המלון צ׳ק-אין מאוחר וגישה במקרה של עיכוב. בחרו רכב שמתאים לשניכם ולמזוודות; אכלו לפני הטיסה או תכננו נשנוש מאוחר. גיבוי אם אף נהג לא מקבל או שההמתנה ארוכה: טרוליבוס 59 מאזור הנוסעים הנכנסים ל-Nádraží Veleslavín (כל 3–10 דק׳, נסיעה של כ-15–17 דק׳), ומשם מטרו A ישירות ל-Můstek, 2–4 דק׳ הליכה מהמלון; בסך הכול כ-40–50 דק׳. כרטיס ל-90 דקות מכסה את הנסיעה: 46 קורונות (כ-6 ₪) לאדם באפליקציית PID Lítačka. הפעילו אותו לפחות 60 שניות לפני העלייה. מי שאינו אזרח האיחוד האירופי או שנגן ונכנס לשהייה קצרה עשוי להידרש להירשם במערכת EES: אם זה חל עליכם, עקבו אחרי השלטים לפני ביקורת הדרכונים.
+  הטווח מתחיל אחרי איסוף המזוודות, לא מרגע הנחיתה. אשרו מול המלון צ׳ק-אין מאוחר וגישה במקרה של עיכוב. בחרו רכב שמתאים לשניכם ולמזוודות. גיבוי אם אף נהג לא מקבל או שההמתנה ארוכה: טרוליבוס 59 מאזור הנוסעים הנכנסים ל-Nádraží Veleslavín (כל 3–10 דק׳, נסיעה של כ-15–17 דק׳), ומשם מטרו A ישירות ל-Můstek, 2–4 דק׳ הליכה מהמלון; בסך הכול כ-40–50 דק׳. כרטיס ל-90 דקות מכסה את הנסיעה: 46 קורונות (כ-6 ₪) לאדם באפליקציית PID Lítačka. הפעילו אותו לפחות 60 שניות לפני העלייה. מי שאינו אזרח האיחוד האירופי או שנגן ונכנס לשהייה קצרה עשוי להידרש להירשם במערכת EES: אם זה חל עליכם, עקבו אחרי השלטים לפני ביקורת הדרכונים.
   [לשדה התעופה בתחבורה ציבורית](https://pid.cz/en/travel-information/airport-and-stations/) · [מערכת EES בשדה](https://www.prg.aero/en/what-eu-entryexit-system-ees)
-
-נשנוש במלון אם צריך.
 
 ## יום 1 · שבת · 19 בדצמבר: Hradčany ו-Prague Castle
 
@@ -49,31 +47,33 @@
   מ-Golden Lane יורדים ב-Old Castle Stairs ל-Malostranská, נוסעים במטרו A תחנה אחת ל-Staroměstská, ומשם כ-5 דק׳ הליכה ל-Staroměstské náměstí: העץ, הדוכנים והחזיתות המוארות.
   אם המדרגות חלקלקות: חשמלית 22 מהתחנה Pražský hrad ל-Malostranská, ומשם אותו מטרו. אם השוק עמוס מדי, אותה כיכר נמצאת גם במסלול של יום ראשון.
 
-ערב: ארוחת ערב בדרך מ-Old Town ל-Jungmann Hotel, כ-5–10 דק׳ מהשוק, ומשם כ-5–10 דק׳ למלון לפי המסעדה. ישירות מ-Old Town Square למלון: 8–12 דק׳ הליכה.
+חזרה: מ-Old Town Square ל-Jungmann Hotel 8–12 דק׳ הליכה.
 
 ## יום 2 · ראשון · 20 בדצמבר: Troja, Old Town Hall ו-Astronomical Clock
 
-המטרה: Troja בחצי יום, כולל הנסיעות, וקודם כול Fata Morgana. הנסיעות לשם וחזרה לבדן כ-80–120 דק׳, לפני זמן הביקור. אחר כך חוזרים לקופה של Old Town Hall לפני ארוחת הצהריים, ומתאימים את הארוחה ואת המגדל לסיור פנים באנגלית שיש בו מקום; אין הפסקה במלון.
+עצירה קצרה בקופה של Old Town Hall, ומשם ל-Troja בחשמלית ובאוטובוס: קודם Fata Morgana, ואחריה הגנים הפתוחים באור יום. המטרה: Troja בחצי יום, כולל הנסיעות; הנסיעות לשם וחזרה לבדן כ-70–95 דק׳. אחר כך Old Town Hall, הכיכר וערב ב-LEVELS; אין הפסקה במלון.
 
-- **Fata Morgana, Prague Botanical Garden** (חממה טרופית); Bolt / Uber לכניסת Bohnice + הליכה בגן · 40–60 דק׳.
-  שעות: 9:00–16:00; כניסה אחרונה 15:30. הקופות של Bohnice ושל Fata Morgana נסגרות ב-16:00, ואחרי זה אי אפשר לצאת דרכן. [שעות הגן](https://www.botanicka.cz/pro-navstevniky/zakladni-informace/oteviraci-doba.html)
-  מ-Jungmann Hotel, Bolt לכניסת Bohnice של הגן הבוטני (K Pazderkám). משם הולכים לפי השילוט דרך היער ועל הגשרון להולכי רגל עד Fata Morgana. מתמקדים בחממה ולא מנסים לכסות את כל הגן.
-  אל תניחו ש-Bolt / Uber יגיעו לרחובות Nádvorní או Trojská ליד הגן: הכניסה מותרת רק לתושבים ולבעלי היתר, ולא פורסם חריג כללי למוניות. הזמינו לכניסת Bohnice, אלא אם לרכב יש היתר. בתחבורה ציבורית כ-50–70 דק׳: מטרו C ל-Nádraží Holešovice ומשם אוטובוס 112.
-  [הגעה לגן](https://www.botanicka.cz/en/for-visitors/basic-info/how-to-get-to-us) · [הדרך ל-Fata Morgana](https://www.botanicka.cz/en/for-visitors/basic-info/faq-the-most-frequently-asked-questions) · [הגבלת כניסת רכבים](https://www.botanicka.cz/clanky/akce/kristalova-zahrada-i-rozzarene-sklenene-instalace)
-- **הגנים הפתוחים ב-Troja (רשות)** (גן בוטני / תצפית מהכרם); הליכה בין חלקי הגן · 10–15 דק׳.
-  שעות: בשעות היום, כל יום 9:00–16:00. [שעות הגן](https://www.botanicka.cz/pro-navstevniky/zakladni-informace/oteviraci-doba.html)
-  רק אם יש זמן: סיבוב קצר בגן הנוי לכיוון התצפית של St Claire’s Vineyard, ואז יציאה דרך Kovárna.
+- **קופת Old Town Hall** (שירות מבקרים); הליכה מ-Jungmann Hotel · 8–12 דק׳.
+  שעות: הבניין והמגדל 9:00–20:00. הלוח הציבורי של הסיורים מגיע כרגע עד 12 בדצמבר, ול-20 בדצמבר עוד לא פורסם. בימי ראשון האחרונים היו סיורים באנגלית ב-11:00, 12:00 ו-13:00, ועוד מאוחר יותר. [Old Town Hall](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
+  עצירה קצרה לפני Troja: קונים כניסה למגדל ומבקשים סיור English Circuit A. עושים את הסיור לפני Troja רק אם אחריו נשאר זמן לנסיעה ולביקור אמיתי בחממה ובגנים הפתוחים לפני שהם נסגרים. אחרת מבקשים סיור מאוחר יותר באותו יום, אם הקופה יכולה להנפיק אותו, וחוזרים אליו אחרי Troja. אם אין סיור מתאים: המגדל והכיכר אחרי Troja.
+  התוספת לסיור נמכרת רק במקום ובאותו יום, בלי הבטחה לשעה או למקום.
+- **Fata Morgana, Prague Botanical Garden** (חממה טרופית); הליכה + חשמלית 17 + אוטובוס 234 + הליכה · 35–50 דק׳.
+  שעות: 9:00–16:00; כניסה אחרונה 15:30. הקופות של Bohnice ושל Fata Morgana נסגרות ב-16:00. בימי שני החממה סגורה. [שעות הגן](https://www.botanicka.cz/pro-navstevniky/zakladni-informace/oteviraci-doba.html)
+  מ-Old Town Square הולכים כ-5 דק׳ לתחנת Staroměstská, נוסעים בחשמלית 17 ל-Nádraží Holešovice, ומשם באוטובוס 234 לתחנה Botanická zahrada Troja, שלפי הגן היא הדרך הנוחה ביותר ל-Fata Morgana. משם הולכים לפי השילוט לקופה של החממה. מתחילים בחממה.
+  בימי ראשון האוטובוס יוצא בערך כל 15 דק׳ בשעות הצהריים; בדקו באפליקציה. אל תזמינו רכב לרחובות Nádvorní או Trojská ליד הגן: הכניסה מותרת רק לתושבים ולבעלי היתר, ולא פורסם חריג כללי למוניות. Bolt / Uber רק אם האפליקציה מראה שנסיעה לנקודת הורדה חוקית מהירה בבירור.
+  [חשמלית 17](https://pid.cz/zastavkove-jizdni-rady/?cid=17&from=1794524400&type=tram) · [אוטובוס 234](https://pid.cz/linka/234) · [הדרך ל-Fata Morgana](https://www.botanicka.cz/en/for-visitors/basic-info/faq-the-most-frequently-asked-questions) · [הגבלת כניסת רכבים](https://www.botanicka.cz/clanky/akce/kristalova-zahrada-i-rozzarene-sklenene-instalace)
+- **הגנים הפתוחים ב-Troja** (גן בוטני / תצפית מהכרם); הגשרון מהחממה + הליכה בגן · 5–10 דק׳.
+  שעות: שני–רביעי 9:00–16:00; חמישי–ראשון עד 21:00 בגלל תערוכת ערב, שאינה חלק מהמסלול. אנחנו מבקרים באור יום; השקיעה ב-20 בדצמבר ב-16:01. [שעות הגן](https://www.botanicka.cz/pro-navstevniky/zakladni-informace/oteviraci-doba.html) [זריחה ושקיעה בפראג, דצמבר 2026](https://www.timeanddate.com/sun/czech-republic/prague?month=12&year=2026)
+  מהחממה עוברים בגשרון להולכי רגל, המעבר היחיד בין שני החלקים, וממשיכים במדרון Stráň ובגן הנוי עד התצפית של St Claire’s Vineyard. ביקור ממוקד באור יום, ויציאה דרך Kovárna.
+  אחרי שיוצאים מאחד החלקים אי אפשר לחזור אליו עם אותו כרטיס.
   [מעבר בתוך הגן](https://www.botanicka.cz/en/for-visitors/basic-info/connection-of-the-area-change-of-validity-of-tickets-and-movement-in-the-garden)
-- **קופת Old Town Hall** (שירות מבקרים); יציאה דרך Kovárna + הליכה לאיסוף + Bolt / Uber + הליכה · 40–60 דק׳.
-  שעות: הבניין והמגדל 9:00–20:00. [Old Town Hall](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
-  יוצאים דרך Kovárna והולכים לנקודת איסוף חוקית בצד של Zoo, באזור Pod Havránkou או U Trojského zámku, ומשם לקצה של Old Town. אין הבטחה שנהג יאסוף בכל נקודה; בדקו באפליקציה. בקופה מבקשים סיור English Circuit A עם מקום פנוי וקונים כניסה למגדל ותוספת לסיור. רכבים לא יכולים להוריד ליד כל פתח במדרחוב.
-  אם דילגתם על הגן הפתוח, חוזרים לכניסת Bohnice לאיסוף. חלופה: אוטובוס 112 מ-Kovárna ל-Nádraží Holešovice ומשם מטרו C, כ-45–65 דק׳ בסך הכול.
-- **ארוחת צהריים ליד Old Town Square** (ארוחה); הליכה · 3–5 דק׳.
-  בוחרים מקום ליד הכיכר אחרי שהסיור אושר. אם הסיור המתאים הבא קרוב, מבקרים קודם ואוכלים אחר כך.
-- **Old Town Hall** (פנים היסטורי / מגדל); הליכה + זמן כניסה · 5–10 דק׳.
-  שעות: כל יום 9:00–20:00. לוח הסיורים הציבורי של Circuit A מתפרסם כרגע רק עד 11 בדצמבר, אז השעות ל-20 בדצמבר עוד לא ידועות. [Old Town Hall](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
+- **ארוחת צהריים ליד Old Town Square** (ארוחה); אוטובוס 112 או 234 מ-Kovárna + חשמלית 17 + הליכה · 30–45 דק׳.
+  מ-Kovárna אוטובוס 112 או 234, כ-9 דק׳ ל-Nádraží Holešovice, ומשם חשמלית 17 ישירות ל-Staroměstská וכ-5 דק׳ הליכה לכיכר. ארוחה ליד הכיכר, מתוזמנת סביב הסיור; אם הסיור קרוב, מבקרים קודם ואוכלים אחר כך.
+  [חשמלית 17](https://pid.cz/zastavkove-jizdni-rady/?cid=17&from=1794524400&type=tram)
+- **Old Town Hall** (פנים היסטורי / מגדל); הליכה + זמן כניסה · 3–5 דק׳.
+  שעות: כל יום 9:00–20:00; המגדל עד 20:00. [Old Town Hall](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/)
   English Circuit A: הקפלה, החדרים ההיסטוריים והמרתפים, וביקור במגדל סביב שעת הסיור. Circuit B כולל רק את המרתפים.
-  כרטיסים באונליין כוללים רק את המגדל; התוספת לסיור נמכרת במקום באותו יום, בלי הבטחה לשעה או למקום. אם אין סיור מתאים, מבקרים במגדל ובכיכר. לפני שמשלמים על המגדל לבד, שאלו בקופה על תוקף הכרטיס ועל ניסיון חוזר ביום שני; אל תניחו שכרטיס של יום ראשון תקף לסיור ביום שני.
+  כרטיסים באונליין כוללים רק את המגדל; התוספת לסיור נמכרת במקום באותו יום. אם עשיתם את הסיור לפני Troja, נשארו רק המגדל והכיכר. אם אין סיור מתאים, מבקרים במגדל ובכיכר.
 - **Old Town Square ו-Týn** (כיכר היסטורית / כנסייה מבחוץ); הליכה · 2–3 דק׳.
   שעות: כיכר פתוחה; Týn מבחוץ.
   מסתובבים ב-Staroměstské náměstí ורואים את Church of Our Lady before Týn מבחוץ.
@@ -83,57 +83,60 @@
 - **LEVELS** (מתחם בילוי למבוגרים); הליכה מ-Astronomical Clock · 12–15 דק׳.
   שעות: ראשון 10:00 עד חצות; כניסה אחרונה 23:15; המטבח פתוח עד 23:00. [שעות LEVELS](https://www.levelsprague.com/en/contact)
   מתחם בילוי בשלוש קומות בבניין Máj: קריוקי, מכוניות מתנגשות, מיני גולף, ארקייד, ביליארד ודארטס, עם כמה ברים ומטבח. משחקים לפי זמן או בקרדיטים, וצוברים נקודות לפרסים.
-  זה ערב הבילוי של הטיול. נמצא ב-Národní 26, 3–6 דק׳ הליכה מ-Jungmann Hotel.
+  זה ערב הבילוי של הטיול. נמצא ב-Národní 26.
 
-ערב: ארוחת ערב ב-LEVELS עצמו, ומשם 3–6 דק׳ הליכה למלון.
+חזרה: מ-LEVELS ל-Jungmann Hotel 3–6 דק׳ הליכה.
 
 ## יום 3 · שני · 21 בדצמבר: Lobkowicz Palace ו-Westfield Chodov
 
-מתחילים ב-Lobkowicz Palace בקצה המזרחי של Prague Castle, ומשם נוסעים ישר ל-Westfield Chodov לשאר היום, כולל ארוחת הצהריים וארוחת הערב. זה הקניון היחיד בטיול.
+מתחילים ב-Lobkowicz Palace בקצה המזרחי של Prague Castle, ומשם נוסעים ישר ל-Westfield Chodov לשאר היום, כולל ארוחת הצהריים. זה הקניון היחיד בטיול.
 
 - **Lobkowicz Palace** (מוזיאון בארמון); הליכה + מטרו A + עלייה ברגל · 20–30 דק׳.
   שעות: כל יום 9:00–17:00. מדריך קולי של 75 דקות. [Lobkowicz Palace](https://www.lobkowicz.cz/en/lobkowicz-palace) [המדריך הקולי](https://www.lobkowicz.cz/en/audio-guide)
   היסטוריה משפחתית, ציורים וכתבי יד מוזיקליים, עם מדריך קולי. כניסה נפרדת; לא צריך את הכרטיס של Prague Castle.
-  מ-Jungmann Hotel הולכים 2–4 דק׳ ל-Můstek, נוסעים במטרו A שתי תחנות ל-Malostranská, ועולים 10–15 דק׳ ב-Old Castle Stairs לשער המזרחי, כולל בידוק ביטחוני. הארמון ממש בפנים, ברחוב Jiřská. Bolt לוקח כ-15–25 דק׳ כולל איסוף.
+  מ-Jungmann Hotel הולכים 2–4 דק׳ ל-Můstek, נוסעים במטרו A שתי תחנות ל-Malostranská, ועולים 10–15 דק׳ ב-Old Castle Stairs לשער המזרחי, כולל בידוק ביטחוני. הארמון ממש בפנים, ברחוב Jiřská. חלופה בלי העלייה, גם כשהמדרגות קפואות: חשמלית 22 ל-Pražský hrad והליכה ממערב למזרח דרך חצרות Prague Castle עד Jiřská. אם גם הירידה במדרגות קפואה, חוזרים בחשמלית 22 ל-Malostranská.
 - **Westfield Chodov** (קניון); ירידה ברגל + מטרו A + מטרו C · 35–45 דק׳.
   שעות: 21–23 בדצמבר: חנויות, מסעדות ו-Grand Kitchen 9:00–21:00, לפי לוח החג של המפעיל. [שעות החג של Westfield Chodov](https://www.westfield.com/cz/czech-republic/chodov/novinky/vanocni-oteviraci-doba/140639)
-  יורדים ב-Old Castle Stairs ל-Malostranská, נוסעים במטרו A ל-Muzeum ומחליפים למטרו C ישירות ל-Chodov; התחנה מחוברת לקניון. ארוחת צהריים, קניות וארוחת ערב, הכול כאן ובלי למהר.
+  יורדים ב-Old Castle Stairs ל-Malostranská, נוסעים במטרו A ל-Muzeum ומחליפים למטרו C ישירות ל-Chodov; התחנה מחוברת לקניון. ארוחת צהריים וקניות עד הסגירה, בלי למהר.
   חזרה: מטרו C ל-Muzeum, מטרו A תחנה אחת ל-Můstek, ו-2–4 דק׳ הליכה למלון; כ-30–35 דק׳ בסך הכול.
 
-ערב: ארוחת ערב ב-Westfield Chodov לפני שהקניון נסגר, ואז מטרו חזרה ל-Jungmann Hotel, כ-30–35 דק׳.
+## יום 4 · שלישי · 22 בדצמבר: הרובע היהודי, Vyšehrad ו-Municipal House
 
-## יום 4 · שלישי · 22 בדצמבר: Vyšehrad, השואה ב-Josefov ו-Municipal House
+ארוחת בוקר מאוחרת כרגיל. בלי סיור ב-Municipal House, או עם סיור מאוחר שמשאיר זמן לשני הביקורים ולצ׳ק-אין (הסדר שכאן): קודם הרובע היהודי הסמוך, ואז Vyšehrad באור יום, Grand Café Orient, Powder Tower ו-Municipal House. סיור מוקדם: מתחילים בסיור, ממשיכים לרובע היהודי ברצף אחד ואז ל-Vyšehrad. סיור באמצע היום: Vyšehrad לפני הסיור, ומהסיור ישר ל-Josefov; בוחרים שעה כזאת רק אם היא שומרת על ארוחת בוקר מאוחרת ועל כשעתיים ב-Josefov לפני הסגירה. אם אף שעה לא מתאימה: Municipal House מבחוץ. בכל המקרים היום נגמר ב-Na Příkopě, קטע הקניות היחיד ברחוב בטיול.
 
-ארוחת בוקר מאוחרת כרגיל. הסדר תלוי בסיור באנגלית שתזמינו ב-Municipal House. סיור מאוחר או בלי סיור (הסדר שכאן): Vyšehrad, שתי התחנות ב-Josefov, Grand Café Orient, Powder Tower ו-Municipal House. סיור באמצע היום: Vyšehrad ומשם ישר לצ׳ק-אין; Orient לפני הסיור רק אם יש זמן, אחרת אחריו; Josefov אחרי הסיור. סיור מוקדם: מתחילים בסיור, ממשיכים ל-Vyšehrad, ואחריו Josefov ו-Orient. אם אין סיור מתאים או שהכול מלא: Municipal House מבחוץ. בכל המקרים היום נגמר ב-Na Příkopě, קטע הקניות היחיד ברחוב בטיול.
-
-- **Vyšehrad** (מבצר / חומות / תצפית לנהר); הליכה + מטרו A + מטרו C + הליכה · 25–35 דק׳.
+- **הרובע היהודי: Jewish Town of Prague** (מוזיאון / בתי כנסת / בית קברות, כרטיס אחד); הליכה מ-Jungmann Hotel דרך Old Town Square · 10–15 דק׳.
+  שעות: אתרי Jewish Museum ובית הקברות 9:00–16:30, כניסה מובטחת עד 16:00; Old-New Synagogue 9:00–17:00. אין סגירה לחג ב-22 בדצמבר. לפי המוזיאון, העומס הגדול בין 11:00 ל-15:00. [שעות Jewish Museum](https://www.jewishmuseum.cz/en/info/visit/opening-hours/) [כללי הביקור 2026](https://c.jewishmuseum.cz/files/ORE2025_19_Navstevniradprorok2026_AJ_aktualizovanaverze_v2.pdf)
+  כרטיס אחד לכל אדם, 600 קורונות (כ-85 ₪), ל-Maisel, Pinkas, Old-New, Spanish ו-Old Jewish Cemetery; תקף לשלושה ימי פתיחה, כניסה אחת לכל אתר. כשעתיים לנקודות העיקריות; הסיבוב המלא לוקח 2–3 שעות.
+  1. Kafka’s birthplace, מבחוץ: לוח ופסל בפינה של St Nicholas ב-Old Town Square; מהבית המקורי נשאר רק השער.
+  2. בדרך ב-Maiselova, דקה או שתיים מבחוץ: ה-Stolperstein של Blanka Janášová ב-Maiselova 3, שגורשה ב-16 באוקטובר 1941 בטרנספורט A, הראשון שיצא מפראג (מתחנת Bubny), ל-Łódź ונרצחה שם; ומעבר לפינה, Jáchymova 3: בית הספר היהודי Jáchymka (1920–1942; רוב הילדים בתמונת הכיתה האחרונה נספו) וה-Stolperstein של Max Eckstein, הראשון בצ׳כיה.
+  3. Maisel Synagogue, בפנים.
+  4. Pinkas Synagogue, בפנים: האנדרטה לכ-80,000 יהודי בוהמיה ומורביה שנרצחו בשואה, ובקומה העליונה ציורי הילדים מגטו Terezín.
+  5. Old Jewish Cemetery, בפנים, ברצף מ-Pinkas.
+  6. ביציאה מבית הקברות, מבחוץ: Klausen Synagogue, שנפתחת רק בזמן תערוכה זמנית ואין כזאת בדצמבר, ו-Ceremonial Hall, שבשיפוץ ותיפתח לפי המוזיאון ב-2027.
+  7. Old-New Synagogue, בפנים, ולידה מבחוץ Jewish Town Hall ו-High Synagogue, שאינם פתוחים לציבור ואינם בכרטיס.
+  8. Spanish Synagogue, בפנים, אחרונה.
+  אם יש תורים, Pinkas ובית הקברות קודמים; לא מובטח שנספיק כל פנים. בכניסות יש בידוק ביטחוני; אסור תיק או תרמיל גדול מ-30 ליטר, ואין שמירת חפצים. כתפיים מכוסות; גברים מכסים את הראש בבית הקברות, ויש כיפות במקום. נעליים יציבות לשבילי בית הקברות. אין צורך לקנות מראש; הכרטיס נמכר גם בקופות.
+  [כרטיס ואתרים (צ׳כית)](https://www.jewishmuseum.cz/informace/navstivte-nas-rozcestnik/vstupne/) · [שאלות נפוצות של Jewish Museum](https://www.jewishmuseum.cz/en/info/quick-option/faq-en/) · [Kafka’s birthplace](https://prague.eu/en/objevujte/kafka-house-kafkuv-dum/) · [Blanka Janášová ב-Stolpersteine CZ](https://stolpersteinecz.cz/janasova-blanka-roz-mahlerova/) · [Jáchymka ב-holocaust.cz](https://www.holocaust.cz/dejiny/soa/zide-v-ceskych-zemich-a-konecne-reseni-zidovske-otazky/protizidovska-politika-po-zrizeni-protektoratu-cechy-a-morava/jachymka/) · [Stolpersteine, האקדמיה הצ׳כית למדעים](https://zachovanipameti.udu.cas.cz/en/monument/491-stolpersteins) · [הטרנספורטים מ-Bubny](https://cpdb.cz/en/site-of-memory)
+- **Vyšehrad** (מבצר / חומות / תצפית לנהר); הליכה + חשמלית 17 + עלייה ברגל · 25–35 דק׳.
   שעות: שטח המבצר, החומות והתצפיות פתוחים לציבור, בחינם. השקיעה ב-22 בדצמבר ב-16:02, וחושך מלא בערך ב-16:41, אז זה הביקור של אור היום. [זריחה ושקיעה בפראג, דצמבר 2026](https://www.timeanddate.com/sun/czech-republic/prague?month=12&year=2026)
-  ביקור באור יום בשטח המבצר: הליכה על החומות עם התצפית על הנהר, Basilica of Sts Peter and Paul מבחוץ ובית הקברות שבו קבורים דבוז׳אק ומוכה.
-  מ-Jungmann Hotel הולכים 2–4 דק׳ ל-Můstek, מטרו A ל-Muzeum, מחליפים למטרו C לתחנת Vyšehrad, ואז כ-10 דק׳ הליכה לשטח המבצר. אחרי סיור מוקדם: מטרו B מ-Náměstí Republiky ל-Florenc ומשם מטרו C ל-Vyšehrad.
-- **Jáchymova 3: Jáchymka ו-Stolperstein של Max Eckstein** (היסטוריית השואה, מבחוץ); מטרו C + מטרו A + הליכה · 25–30 דק׳.
-  שעות: רחוב פתוח; הבניין מבחוץ בלבד. [Jáchymka ב-holocaust.cz](https://www.holocaust.cz/dejiny/soa/zide-v-ceskych-zemich-a-konecne-reseni-zidovske-otazky/protizidovska-politika-po-zrizeni-protektoratu-cechy-a-morava/jachymka/) [Stolpersteine, האקדמיה הצ׳כית למדעים](https://zachovanipameti.udu.cas.cz/en/monument/491-stolpersteins)
-  בבניין פעל בית הספר היהודי Jáchymka, בין 1920 ל-1942. רוב הילדים שבתמונת הכיתה האחרונה, מיוני 1942, נספו בגטאות ובמחנות הנאציים; אחד התלמידים היה Petr Ginz. באותה כתובת נמצא ה-Stolperstein של Max Eckstein, שגורש ל-Łódź ב-1941 ונרצח שם. זו האבן הראשונה בצ׳כיה, ש-Günter Demnig הניח בעצמו ב-2008.
-  מ-Vyšehrad: מטרו C ל-Muzeum, מטרו A ל-Staroměstská, וכ-5 דק׳ הליכה. אחרי סיור באמצע היום: 12–15 דק׳ הליכה מ-Municipal House דרך Old Town. בפנים יש תערוכה על בית הספר, אבל שעות הפתיחה שלה בתאריך הזה לא אומתו, אז רואים את הבניין מבחוץ.
-- **Maiselova 3: Stolperstein של Blanka Janášová** (היסטוריית השואה, מבחוץ); הליכה · 2–3 דק׳.
-  שעות: רחוב פתוח; האבן משובצת במדרכה. [Blanka Janášová ב-Stolpersteine CZ](https://stolpersteinecz.cz/janasova-blanka-roz-mahlerova/)
-  Blanka Janášová, לבית Mahlerová, נולדה ב-1906 וגורשה ב-16 באוקטובר 1941 בטרנספורט A ל-Łódź, שם נרצחה. זה היה הטרנספורט הראשון שיצא מפראג, מתחנת Bubny. האבן הונחה ב-2024; באותה כתובת יש גם אבנים לבני משפחת Bergmann.
-  [הטרנספורטים מ-Bubny](https://cpdb.cz/en/site-of-memory)
-- **Grand Café Orient** (בית קפה קוביסטי היסטורי); הליכה דרך Old Town · 10–12 דק׳.
+  ביקור באור יום בשטח המבצר: החומות עם התצפית על הנהר, Basilica of Sts Peter and Paul מבחוץ ובית הקברות שבו קבורים דבוז׳אק ומוכה. חוצים את המבצר ממערב למזרח ויוצאים לתחנת המטרו Vyšehrad.
+  מ-Spanish Synagogue הולכים לתחנת Staroměstská או Právnická fakulta, הקרובה מביניהן, נוסעים בחשמלית 17 ל-Výtoň, ועולים ברגל כ-10–15 דק׳ בעלייה תלולה. אם השביל קפוא: מטרו A מ-Staroměstská ל-Muzeum ומטרו C ל-Vyšehrad. בסדר של סיור באמצע היום Vyšehrad ראשון: מ-Můstek מטרו A ל-Muzeum ומטרו C ל-Vyšehrad.
+  [חשמלית 17](https://pid.cz/zastavkove-jizdni-rady/?cid=17&from=1794524400&type=tram)
+- **Grand Café Orient** (בית קפה קוביסטי היסטורי); מטרו C + הליכה · 20–25 דק׳.
   שעות: ימי חול 9:00–21:00, לפי בית הקפה. [Grand Café Orient](https://grandcafeorient.cz/en/)
-  בית הקפה הקוביסטי בקומה הראשונה של Dům U Černé Matky Boží, ב-Ovocný trh 19 בפינת Celetná. ארוחת צהריים או קפה ועוגה.
+  בית הקפה הקוביסטי בקומה הראשונה של Dům U Černé Matky Boží, ב-Ovocný trh 19 בפינת Celetná. קפה ועוגה או ארוחה קלה.
+  מתחנת Vyšehrad מטרו C ל-Hlavní nádraží וכ-10 דק׳ הליכה, או מטרו C ל-Florenc ומטרו B תחנה אחת ל-Náměstí Republiky.
 - **Powder Tower** (מגדל, מבחוץ בלבד); הליכה לאורך Celetná · 3–5 דק׳.
   שעות: מבחוץ בלבד.
   השער הגותי בקצה המזרחי של Old Town; רואים אותו מבחוץ. Municipal House צמוד אליו.
 - **Obecní dům, Municipal House** (סיור פנים בסגנון אר נובו); הליכה · 1–2 דק׳.
   שעות: הקופה 10:00–19:00; הסיור כשעה. הלוח הציבורי של הסיורים מתפרסם כרגע רק עד 17 בדצמבר, אז השעות ל-22 בדצמבר עוד לא ידועות. ביום שלישי 8 בדצמבר היו סיורים באנגלית ב-13:00 וב-14:00; ביום שלישי 15 בדצמבר לא מופיע סיור. [סיורים ב-Municipal House](https://www.obecnidum.cz/en/tours/)
   סיור מודרך באנגלית בפנים המבנה, בשעה שהזמנתם.
-  סיור באמצע היום: מגיעים ישר מ-Vyšehrad (מטרו C ל-Hlavní nádraží ו-8–10 דק׳ הליכה) עם מרווח לצ׳ק-אין. אם אין סיור מתאים או שהכול מלא: רואים את המבנה מבחוץ.
+  סיור באמצע היום: מגיעים ישר מ-Vyšehrad (מטרו C ל-Hlavní nádraží ו-8–10 דק׳ הליכה) עם מרווח לצ׳ק-אין, ומהסיור הולכים ישר ל-Josefov. אם אין סיור מתאים או שהכול מלא: רואים את המבנה מבחוץ.
 - **Na Příkopě** (רחוב קניות); הליכה · 1–2 דק׳.
   שעות: רחוב פתוח; שעות החנויות משתנות לפי חנות.
   מ-Náměstí Republiky, ליד Powder Tower, לאורך Na Příkopě עד Můstek, ומשם 2–4 דק׳ ל-Jungmann Hotel. זה קטע הקניות היחיד ברחוב בטיול.
-  אם Josefov היה אחרון, הולכים ממנו ל-Náměstí Republiky, כ-12–15 דק׳, ומתחילים משם.
-
-ערב: ארוחת ערב לאורך Na Příkopě או ליד Můstek, ומשם 2–5 דק׳ הליכה ל-Jungmann Hotel לפי המסעדה.
+  אם Josefov היה אחרון, הולכים משם ל-Náměstí Republiky דרך Celetná, כ-12–15 דק׳, ועוברים ב-Grand Café Orient בדרך.
 
 ## יום 5 · רביעי · 23 בדצמבר: Petřín, Malá Strana, ספרים ו-Charles Bridge
 
@@ -169,7 +172,7 @@
   שעות: כל יום 10:00–22:00 (28 בנובמבר 2026–6 בינואר 2027). [מארגני שווקי חג המולד](https://trhypraha.cz/trhy/seznam-trhu/vanocni-trhy-2026)
   ממשיכים בסמטאות Old Town לחלק התחתון של Václavské náměstí, לשוק חג המולד הגדול השני.
 
-ערב: ארוחת ערב ליד הקצה התחתון של Wenceslas Square, 5–10 דק׳ הליכה, ומשם כ-3–10 דק׳ חזרה ל-Jungmann Hotel לפי המסעדה. המלון רק 2–5 דק׳ מאזור השוק; לא צריך מטרו או רכב. אורזים הערב.
+חזרה: מהשוק ב-Wenceslas Square ל-Jungmann Hotel 2–5 דק׳ הליכה; לא צריך מטרו או רכב. אורזים הערב.
 
 ## חמישי · 24 בדצמבר: חזרה הביתה
 
@@ -197,7 +200,7 @@
 
 **הליכה בקטעים קצרים, חיסכון בזמן בארוכים:** הולכים ברגל בקטעים קצרים במרכז, בדרך כלל עד כ-22 דקות, ויותר כשיש עליות. בנסיעות ארוכות משווים Bolt / Uber מול תחבורה ציבורית מדלת לדלת, כולל איסוף, הליכה, המתנות ופקקים. חיסכון משמעותי בזמן שווה תשלום; לא חייבים תחבורה ציבורית רק כי היא זולה יותר.
 
-**מתי רכב משתלם:** Bolt היא ההסעה שנבחרה לשתי הנסיעות לשדה התעופה. Bolt / Uber לשני הכיוונים של Troja. ל-Prague Castle ולקטעים ארוכים אחרים משווים בזמן אמת: חיסכון של כ-15–20 דקות הוא קו מנחה מעשי, לא כלל נוקשה. רכב לא בהכרח מהיר יותר במרכז, שרובו מדרחוב, ואין סיבה לנסוע במקום הליכה קצרה. אין צורך בהשכרת רכב.
+**מתי רכב משתלם:** Bolt היא ההסעה שנבחרה לשתי הנסיעות לשדה התעופה. ל-Troja בחשמלית ובאוטובוס בשני הכיוונים; Bolt / Uber רק לנקודת הורדה חוקית ורק אם זה מהיר בבירור. ל-Prague Castle ולקטעים ארוכים אחרים משווים בזמן אמת: חיסכון של כ-15–20 דקות הוא קו מנחה מעשי, לא כלל נוקשה. רכב לא בהכרח מהיר יותר במרכז, שרובו מדרחוב, ואין סיבה לנסוע במקום הליכה קצרה. אין צורך בהשכרת רכב.
 
 **אילו כרטיסים לקנות:** בימים עם הרבה הליכה, כרטיסים בודדים. ביום של Petřín, כרטיס ל-24 שעות באפליקציה עולה 140 קורונות (כ-20 ₪) לאדם וכולל את שתי הנסיעות בפוניקולר. כרטיס ל-72 שעות באפליקציה עולה 340 קורונות (כ-48 ₪) לאדם; קונים אותו רק אם צפויות מספיק נסיעות.
 
@@ -227,4 +230,4 @@
 
 ### כל השאר: קונים במקום
 
-את הכרטיסים ל-Prague Castle, ל-Lobkowicz Palace, לכניסה הרגילה לגן ב-Troja, ל-Petřín Tower ול-St Nicholas Church קונים במקום. ב-Old Town Hall קונים בקופה ביום ראשון כניסה למגדל ותוספת לסיור English Circuit A, בכפוף למקום; כרטיסים באונליין כוללים רק את המגדל. גם תחבורה ציבורית קונים לפי הצורך; לשני השווקים, ל-Vyšehrad ולאבני הזיכרון ב-Josefov אין כניסה בתשלום. קנייה במקום עלולה לכלול תור, אז בדקו את הגישה באותו יום לפני היציאה.
+את הכרטיסים ל-Prague Castle, ל-Lobkowicz Palace, ל-Jewish Museum (כרטיס אחד לכל האתרים), לכניסה הרגילה לגן ב-Troja, ל-Petřín Tower ול-St Nicholas Church קונים במקום. ב-Old Town Hall קונים בקופה ביום ראשון כניסה למגדל ותוספת לסיור English Circuit A, בכפוף למקום; כרטיסים באונליין כוללים רק את המגדל. גם תחבורה ציבורית קונים לפי הצורך; לשני השווקים ול-Vyšehrad אין כניסה בתשלום. קנייה במקום עלולה לכלול תור, אז בדקו את הגישה באותו יום לפני היציאה.
