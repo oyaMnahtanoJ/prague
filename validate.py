@@ -119,7 +119,10 @@ def stop(day, name):
 def order(day):
     return [r['name'] for r in day['rows']]
 fata = stop(DAYS[5], 'Fata Morgana, Prague Botanical Garden')
-check(order(DAYS[5])==['Fata Morgana, Prague Botanical Garden','הגנים הפתוחים ב-Troja','ארוחת צהריים מאוחרת ליד Wenceslas Square','שוק חג המולד ב-Wenceslas Square'], 'Wednesday must be Troja, then the Wenceslas Square market')
+check(order(DAYS[5])==['Fata Morgana, Prague Botanical Garden','הגנים הפתוחים ב-Troja','ארוחת צהריים מאוחרת ב-Malá Strana','Malá Strana: Malostranské náměstí והסמטאות','שוק חג המולד ב-Wenceslas Square'], 'Wednesday must be Troja, Malá Strana, then the Wenceslas Square market last')
+check('22' in stop(DAYS[5], 'שוק חג המולד ב-Wenceslas Square')['mode'] and 'Národní třída' in stop(DAYS[5], 'שוק חג המולד ב-Wenceslas Square')['text'], 'Wednesday tram 22 to Národní třída missing')
+malls = [(d['id'], r['name']) for d in DAYS for r in d['rows'] if 'קניון' in r['kind']]
+check(malls==[('d4','Westfield Chodov')], 'Westfield Chodov on Monday must be the only mall')
 check('סביב הצהריים' in fata['text'] and '23 בדצמבר' in fata['note'] and 'pid-calendar' in fata['links'], 'Wednesday Troja timing or 23 December fallback timetable missing')
 check('23 בדצמבר' in stop(DAYS[5], 'הגנים הפתוחים ב-Troja')['hours'] and '16:03' in stop(DAYS[5], 'הגנים הפתוחים ב-Troja')['hours'], 'Troja Wednesday hours or sunset missing')
 check(not any('רשות' in r['name'] or 'רשות' in r['kind'] for d in DAYS for r in d['rows'] if r['kind']==MARKET or 'Troja' in r['name'] or 'Fata' in r['name']), 'Troja and markets must not be optional')
@@ -127,7 +130,7 @@ check('Bolt' in fata['mode'] and 'Pod Havránkou' in fata['mode'] and 'troja-zoo
 check('234' in fata['note'] and 'Botanická zahrada Troja' in fata['note'] and 'bus234' in fata['links'], 'Troja transit fallback missing')
 garden = stop(DAYS[5], 'הגנים הפתוחים ב-Troja')
 check('רשות' not in garden['name'] and 'רק אם יש זמן' not in garden['text'], 'Troja outdoor gardens must be a regular stop')
-back_troja = stop(DAYS[5], 'ארוחת צהריים מאוחרת ליד Wenceslas Square')
+back_troja = stop(DAYS[5], 'ארוחת צהריים מאוחרת ב-Malá Strana')
 check('Kovárna' in back_troja['mode'] and 'Bolt' in back_troja['mode'] and 'Pod Havránkou' in back_troja['text'] and '112' in back_troja['note'], 'Troja return must leave via Kovárna to a Zoo-side Bolt pickup, with the bus fallback')
 check(order(DAYS[2])[-4:]==['Old Town Hall','Astronomical Clock','Old Town Square ו-Týn','שוק חג המולד ב-Old Town Square'], 'Sunday must run Old Town Hall, the Clock, Týn, then the Old Town Square market last')
 check(not any(r['kind']==MARKET for r in DAYS[1]['rows']), 'Saturday market must move to Sunday')
@@ -142,9 +145,9 @@ check('9:00–21:00' in stop(DAYS[3], 'Westfield Chodov')['hours'] and 'westfiel
 tue = order(DAYS[4])
 check(tue==['הרובע היהודי: Jewish Town of Prague','Grand Café Orient','Powder Tower','Obecní dům, Municipal House','Na Příkopě'], 'Tuesday must be the Jewish Quarter first, then Orient, Powder Tower, Municipal House and Na Příkopě')
 sat = order(DAYS[1])
-check(sat[-2:]==['Lobkowicz Palace','Malá Strana: Malostranské náměstí והסמטאות'], 'Saturday must end with Lobkowicz, then the Malá Strana attraction')
-lesser = stop(DAYS[1], 'Malá Strana: Malostranské náměstí והסמטאות')
-check({'lesser-town','nicholas'} <= set(lesser['cover']) and '15:45' in lesser['hours'] and 'St Nicholas' in lesser['note'] and 'Nerudova' in lesser['text'], 'Saturday Malá Strana stop, St Nicholas condition or walk missing')
+check(sat[-1]=='Lobkowicz Palace' and 'Old Castle Stairs' in DAYS[1]['back'], 'Saturday must end with Lobkowicz and the return down the Old Castle Stairs')
+lesser = stop(DAYS[5], 'Malá Strana: Malostranské náměstí והסמטאות')
+check({'lesser-town','nicholas'} <= set(lesser['cover']) and '15:45' in lesser['hours'] and '23 בדצמבר' in lesser['hours'] and 'St Nicholas' in lesser['note'] and 'Nerudova' in lesser['text'], 'Wednesday Malá Strana stop, St Nicholas condition or walk missing')
 shopping = [(d['id'], r['name']) for d in DAYS for r in d['rows'] if r['kind']=='רחוב קניות']
 check(shopping==[('d5','Na Příkopě')], 'Na Příkopě on Tuesday must be the only street-shopping stop')
 quarter = stop(DAYS[4], 'הרובע היהודי: Jewish Town of Prague')
@@ -170,8 +173,9 @@ check('מוקדם' in DAYS[4]['intro'] and 'מבחוץ' in stop(DAYS[4], 'Obecn�
 check(not any('(רשות)' in r['name'] for d in DAYS[3:5] for r in d['rows']), 'Monday and Tuesday stops must be regular')
 check('22' in stop(DAYS[1], 'Hradčanské náměstí')['mode'] and '22' in DAYS[1]['back'], 'Saturday direct tram 22 legs missing')
 check(order(DAYS[2])[:5]==['National Theatre','Petřín Tower','Charles Bridge','ארוחת צהריים בצד של Old Town','Old Town Hall'], 'Sunday must run National Theatre, Petřín, Charles Bridge, lunch, then Old Town Hall')
-for d in DAYS[2:]:
-    check(not any(c in ('lesser-town','nicholas') for r in d['rows'] for c in r['cover']) and not any('Malá Strana' in r['name'] or 'St Nicholas' in r['name'] for r in d['rows']), f'{d["id"]}: Malá Strana is a stop only on Saturday')
+for d in DAYS[:5]:
+    check(not any(c in ('lesser-town','nicholas') for r in d['rows'] for c in r['cover']) and not any('Malá Strana' in r['name'] or 'St Nicholas' in r['name'] for r in d['rows']), f'{d["id"]}: Malá Strana is a stop only on Wednesday')
+check('ביום רביעי' in DAYS[2]['intro'] and 'בלי עצירת ביקור' in stop(DAYS[2], 'Charles Bridge')['text'], 'Sunday must only pass through Malá Strana')
 check('פוניקולר' in stop(DAYS[2], 'Petřín Tower')['mode'] and 'יורדים בפוניקולר' in stop(DAYS[2], 'Petřín Tower')['text'] and 'Pohořelec' in stop(DAYS[2], 'Petřín Tower')['note'] and 'מזרחה' in stop(DAYS[2], 'Charles Bridge')['text'], 'Sunday funicular round trip, fallback or eastbound bridge missing')
 check('Jungmann Hotel' in quarter['mode'] and '45–60 דק׳ אחרי הפתיחה' in quarter['text'], 'Tuesday Jewish Quarter morning arrival target missing')
 check('22 בדצמבר' in quarter['hours'] and '22 בדצמבר' in quarter['note'] and '24 בדצמבר' in quarter['hours'], 'Jewish Quarter 22 December hours or ticket date missing')
