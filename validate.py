@@ -139,8 +139,10 @@ quarter = stop(DAYS[4], 'הרובע היהודי: Jewish Town of Prague')
 check(not any('Synagogue' in r['name'] or 'Cemetery' in r['name'] for d in DAYS for r in d['rows']), 'Jewish Quarter sites must stay in one row')
 for site in ('Kafka’s birthplace','High Synagogue','Jewish Town Hall','Klausen Synagogue','Maisel Synagogue','Pinkas Synagogue','Spanish Synagogue','Old Jewish Cemetery','Old-New Synagogue','Ceremonial Hall'):
     check(site in quarter['text'], f'Jewish Quarter row missing {site}')
-for site in ('Maisel Synagogue','Pinkas Synagogue','Old Jewish Cemetery','Old-New Synagogue','Spanish Synagogue'):
+for site in ('Maisel Synagogue','Pinkas Synagogue','Old-New Synagogue','Spanish Synagogue'):
     check(re.search(re.escape(site)+r'[^.]{0,4}בפנים', quarter['text']), f'Ticketed interior not marked inside: {site}')
+check('Old Jewish Cemetery, כניסה עם הכרטיס' in quarter['text'], 'Cemetery must be marked as the ticketed outdoor site')
+check('אי אפשר להיכנס שוב' in stop(DAYS[2], 'הגנים הפתוחים ב-Troja')['note'], 'Troja re-entry rule missing')
 for site in ('Kafka’s birthplace','Klausen Synagogue','Ceremonial Hall','Jewish Town Hall','High Synagogue'):
     seg = quarter['text'][quarter['text'].index(site)-80:quarter['text'].index(site)+120]
     check('מבחוץ' in seg, f'Non-ticketed site not marked outside: {site}')
