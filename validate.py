@@ -15,9 +15,12 @@ NO_HOURS = {MEAL, HOTEL_KIND, AIRPORT}
 WEEKDAYS = {'Fri':'שישי','Sat':'שבת','Sun':'ראשון','Mon':'שני','Tue':'שלישי','Wed':'רביעי','Thu':'חמישי'}
 HEBREW = re.compile('[\u0590-\u05FF]')
 def sightseeing_has_clock(day):
-    """Opening hours may contain times; route text, notes and intros may not."""
+    """Allow times in opening hours and in a meal's details."""
     route = {key: value for key, value in day.items() if key != 'rows'}
-    route['rows'] = [{k: v for k, v in r.items() if k != 'hours'} for r in day.get('rows', [])]
+    route['rows'] = []
+    for row in day.get('rows', []):
+        skipped = {'hours', 'text'} if row.get('kind') == MEAL else {'hours'}
+        route['rows'].append({key: value for key, value in row.items() if key not in skipped})
     return bool(re.search(r'\b\d{1,2}:\d{2}\b', str(route)))
 
 check(not sightseeing_has_clock({'rows': [{'hours': '9:00–16:00'}]}),
@@ -108,7 +111,7 @@ for name in ('index.html','itinerary.md','README.md'):
     document=(ROOT/name).read_text()
     for stale in ('Haštalsk','Dlouhá třída','hotel area','Supplied fare','choose the hotel','Where to stay','Provisional','provisional'):
         check(stale not in document, f'Stale hotel or flight wording in {name}: {stale}')
-check('2–5 דק׳' in DAYS[5]['back'] and 'אורזים' in DAYS[5]['back'], 'Wednesday market return and packing note missing')
+check('Charles Bridge' in DAYS[5]['back'] and 'אורזים' in DAYS[5]['back'], 'Wednesday return from Charles Bridge and packing note missing')
 check(all(not any(k=='dinner' for k in d) for d in DAYS), 'Dinner field must stay removed')
 check(all(DAYS[i]['back'].startswith('חזרה:') for i in (1,2,5)), 'Return-to-hotel lines missing on Saturday, Sunday or Wednesday')
 outside = {r['name'] for d in DAYS for r in d['rows'] if 'מבחוץ' in r['hours']}
@@ -119,7 +122,7 @@ def stop(day, name):
 def order(day):
     return [r['name'] for r in day['rows']]
 fata = stop(DAYS[5], 'Fata Morgana, Prague Botanical Garden')
-check(order(DAYS[5])==['Fata Morgana, Prague Botanical Garden','הגנים הפתוחים ב-Troja','ארוחת צהריים מאוחרת ליד Wenceslas Square','שוק חג המולד ב-Wenceslas Square'], 'Wednesday must be Troja, then the Wenceslas Square market')
+check(order(DAYS[5])==['Fata Morgana, Prague Botanical Garden','הגנים הפתוחים ב-Troja','ארוחת צהריים מאוחרת ליד Wenceslas Square','שוק חג המולד ב-Wenceslas Square','מסעדת הפתעה ליד Charles Bridge'], 'Wednesday must be Troja, then the Wenceslas Square market, then the surprise restaurant')
 check('סביב הצהריים' in fata['text'] and '23 בדצמבר' in fata['note'] and 'pid-calendar' in fata['links'], 'Wednesday Troja timing or 23 December fallback timetable missing')
 check('23 בדצמבר' in stop(DAYS[5], 'הגנים הפתוחים ב-Troja')['hours'] and '16:03' in stop(DAYS[5], 'הגנים הפתוחים ב-Troja')['hours'], 'Troja Wednesday hours or sunset missing')
 check(not any('רשות' in r['name'] or 'רשות' in r['kind'] for d in DAYS for r in d['rows'] if r['kind']==MARKET or 'Troja' in r['name'] or 'Fata' in r['name']), 'Troja and markets must not be optional')

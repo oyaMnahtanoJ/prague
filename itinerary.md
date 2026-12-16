@@ -148,7 +148,7 @@
 
 ## יום 5 · רביעי · 23 בדצמבר: Troja ושוק חג המולד ב-Wenceslas Square
 
-בוקר רגוע, ואז Troja ב-Bolt: מגיעים ל-Fata Morgana סביב הצהריים, ואחריה הגנים הפתוחים באור יום. המטרה: Troja בחצי יום, כולל הנסיעות. בחזרה ארוחת צהריים מאוחרת ליד המלון, ובערב שוק חג המולד ב-Wenceslas Square.
+בוקר רגוע, ואז Troja ב-Bolt: מגיעים ל-Fata Morgana סביב הצהריים, ואחריה הגנים הפתוחים באור יום. המטרה: Troja בחצי יום, כולל הנסיעות. בחזרה ארוחת צהריים מאוחרת ליד המלון, ובערב שוק חג המולד ב-Wenceslas Square ומסעדת הפתעה ליד Charles Bridge.
 
 - **Fata Morgana, Prague Botanical Garden** (חממה טרופית); Bolt לחניון Zoo Praha ב-Pod Havránkou + הליכה · 40–55 דק׳.
   שעות: 9:00–16:00; כניסה אחרונה 15:30. הקופות של Bohnice ושל Fata Morgana נסגרות ב-16:00. בימי שני החממה סגורה. [שעות הגן](https://www.botanicka.cz/pro-navstevniky/zakladni-informace/oteviraci-doba.html)
@@ -166,8 +166,10 @@
 - **שוק חג המולד ב-Wenceslas Square** (שוק חג המולד); הליכה · 2–5 דק׳.
   שעות: כל יום 10:00–22:00 (28 בנובמבר 2026–6 בינואר 2027). [מארגני שווקי חג המולד](https://trhypraha.cz/trhy/seznam-trhu/vanocni-trhy-2026)
   החלק התחתון של Václavské náměstí, שוק חג המולד הגדול השני, ממש ליד המלון.
+- **מסעדת הפתעה ליד Charles Bridge** (ארוחה); הליכה לאזור הגשר · 12–18 דק׳.
+  ב-20:00.
 
-חזרה: מהשוק ב-Wenceslas Square ל-Jungmann Hotel 2–5 דק׳ הליכה; לא צריך מטרו או רכב. אורזים הערב.
+חזרה: מאזור Charles Bridge ל-Jungmann Hotel ברגל. אורזים הערב.
 
 ## חמישי · 24 בדצמבר: חזרה הביתה
 
