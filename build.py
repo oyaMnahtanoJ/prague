@@ -78,14 +78,14 @@ def build():
     transports = ''.join(f'<h3>{e(t)}</h3><p>{e(p)}</p>' for t,p in TRANSPORT)
     car = ''.join(f'<p>{e(p)}</p>' for p in CAR)
     flight_summary = 'טיסות מאושרות, כל השעות מקומיות: 18 בדצמבר, Smartwings QS1285, TLV 16:50 → PRG 20:00; 24 בדצמבר, PRG 12:45 → TLV 17:35. כדי לדעת מה השעה בפראג, מפחיתים שעה אחת מהשעה בישראל. בדקו בכרטיסים את הכבודה ואת תנאי המחיר.'
-    intro = f'התחנות מופיעות לפי סדר הביקור, בלי לוח זמנים יומי ובלי משך ביקור. לכל אטרקציה מופיעות שעות הפתיחה שלה באותו תאריך; שעות סגירה וכניסה אחרונה הן מועד אחרון, לא שעת הגעה מומלצת. כל הנסיעות מהמלון יוצאות מ-Jungmann Hotel, Jungmannovo náměstí 2. טווחי הנסיעה כוללים המתנה רגילה היכן שמצוין, והם הערכות ולא מסלולים שנמדדו. ארוחת בוקר רגועה ויציאה בשעות הבוקר המאוחרות; בחרו סיורים מוזמנים שמתאימים לקצב הזה. יום החזרה הוא החריג שמתחיל מוקדם. שעות הפתיחה נבדקו באתרי המפעילים ב-{CHECKED}; בדקו שוב לפני היציאה. שמות המקומות נשארו באותיות לטיניות, כמו בשלטים ובמפות.'
+    intro = f'התחנות מופיעות לפי סדר הביקור, בלי לוח זמנים יומי ובלי משך ביקור. לכל אטרקציה מופיעות שעות הפתיחה שלה באותו תאריך; שעות סגירה וכניסה אחרונה הן מועד אחרון, לא שעת הגעה מומלצת. כל הנסיעות מהמלון יוצאות מ-Jungmann Hotel, Jungmannovo náměstí 2. טווחי הנסיעה כוללים המתנה רגילה היכן שמצוין, והם הערכות ולא מסלולים שנמדדו. ברוב ימי הטיול אפשר לצאת בשעות הבוקר המאוחרות. ביום רביעי יוצאים לפי שעת המופע, וביום החזרה לפי שעת הטיסה. שעות הפתיחה נבדקו באתרי המפעילים ב-{CHECKED}; בדקו שוב לפני היציאה. שמות המקומות נשארו באותיות לטיניות, כמו בשלטים ובמפות.'
     html = f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="פראג, 18–24 בדצמבר 2026: מסלול לזוג עם זמני נסיעה: Prague Castle ו-Malá Strana, הגן הבוטני ב-Troja, Vyšehrad ו-Westfield Chodov, Old Town ו-Municipal House, Petřín והרובע היהודי, ושני שווקי חג המולד.">
 <title>פראג</title><style>{(ROOT/'style.css').read_text()}</style></head><body>
 <a href="#itinerary" class="skip">דילוג למסלול</a>
 <header class="masthead container"><div class="eyebrow">18–24 בדצמבר 2026</div><h1>פראג</h1>
 <div class="actions"><a href="itinerary.md">המסלול כטקסט פשוט</a><a href="https://github.com/oyaMnahtanoJ/prague">GitHub</a><button type="button" onclick="window.print()">הדפסה / שמירה כ-PDF</button></div></header>
-<nav class="jump" aria-label="מעבר ליום או לחלק בתכנון"><div class="container">{nav}<a href="#stay">מלון</a><a href="#transport">תחבורה</a><a href="#book">להזמין מראש</a></div></nav>
+<nav class="jump" aria-label="מעבר ליום או לחלק בתכנון"><div class="container">{nav}<a href="#stay">מלון</a><a href="#transport">תחבורה</a><a href="#book">הזמנות וכרטיסים</a></div></nav>
 <main class="container" id="itinerary"><section aria-labelledby="week"><h2 id="week">השבוע במבט אחד</h2><div class="panel overview">{overview}</div><p class="small">{e(intro)}</p><p class="small">{e(flight_summary)}</p></section>
 {''.join(day_html(d,i if 0 < i < len(DAYS)-1 else None) for i,d in enumerate(DAYS))}
 <section id="stay"><h2>המלון שלכם</h2><div class="panel"><h3>{e(HOTEL[0])}</h3><p>{e(HOTEL[1])}</p><p class="small">{e(HOTEL[2])}</p></div></section>
@@ -94,7 +94,7 @@ def build():
 <div class="panel"><h3>מחירי תחבורה ציבורית</h3><div class="table-scroll"><table><thead><tr><th scope="col">תוקף</th><th scope="col">אפליקציה / מבוגר</th><th scope="col">אפליקציה / שני מבוגרים</th><th scope="col">נייר / מבוגר</th></tr></thead><tbody>{fares}</tbody></table></div>
 <p class="small">כאן מוצג תוקף הכרטיס, לא משך ביקור מומלץ. הפוניקולר ל-Petřín כלול בכרטיסים ל-24 ול-72 שעות, אבל לא בכרטיסים הרגילים ל-30 או ל-90 דקות. נסיעה בודדת בפוניקולר עולה {e(price(90))} באפליקציה או {e(price(100))} אחרת, לאדם, לכיוון אחד.</p>
 <h3>תקציב רכב, לנסיעה</h3>{car}<p class="small">{e(FX_NOTE)} {link('czk-rate')}</p></div></section>
-<section id="book"><h2>להזמין מראש, ומתי</h2><p class="lede">הרשימה הקצרה של מה שצריך להזמין מראש. את שאר הכרטיסים קונים במקום.</p><div class="panel">{bookings}</div><div class="panel"><h3>כל השאר: קונים במקום</h3><p>{e(ON_DAY)}</p></div></section>
+<section id="book"><h2>הזמנות וכרטיסים</h2><p class="lede">כרטיסי האטרקציות שנותרו זמינים בקופות. אפשר לבדוק מראש איסוף לשדה.</p><div class="panel">{bookings}</div><div class="panel"><h3>כרטיסים ביום הביקור</h3><p>{e(ON_DAY)}</p></div></section>
 </main><footer class="footer"><div class="container">פראג · 18–24 בדצמבר 2026</div></footer></body></html>'''
     (ROOT/'index.html').write_text('\n'.join(line.rstrip() for line in html.splitlines())+'\n', encoding='utf-8')
     md=['# פראג','','18–24 בדצמבר 2026','',intro,'',flight_summary,'']
@@ -116,7 +116,7 @@ def build():
     md += ['| תוקף | אפליקציה / מבוגר | אפליקציה / שניים | נייר / מבוגר |','| --- | --- | --- | --- |']
     md += ['| '+label+' | '+' | '.join(price(v) for v in values)+' |' for label,*values in FARES]
     md += ['',f'פוניקולר, כיוון אחד: {price(90)} באפליקציה או {price(100)} אחרת, לאדם; כלול בכרטיסים ל-24 ול-72 שעות.','']
-    md += CAR+['',FX_NOTE,'','## להזמין מראש, ומתי','']
+    md += CAR+['',FX_NOTE,'','## הזמנות וכרטיסים','']
     for w,t,p,s in BOOKINGS:
         md += [f'- **{w}: {t}.** {p}']
         if s: md.append(f'  [{SOURCES[s][0]}]({SOURCES[s][1]})')

@@ -4,11 +4,11 @@ Page text is Hebrew. Place, street, station and venue names stay in their
 original Latin-script form so they match signs and maps.
 """
 UPDATED = '23 בספטמבר 2026'
-CHECKED = '5 בדצמבר 2026'
+CHECKED = '16 בדצמבר 2026'
 BASE = 'Jungmann Hotel, Jungmannovo náměstí 2, 110 00 Prague, Czech Republic'
 CZK_NIS = 0.1413
 SOURCES = {
- 'municipal': ('סיורים ב-Municipal House', 'https://www.obecnidum.cz/en/tours/'),
+ 'nutcracker': ('The Nutcracker ב-National Theatre', 'https://www.narodni-divadlo.cz/en/show/louskacek-vanocni-pribeh-1520146'),
  'hall': ('Old Town Hall', 'https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/'),
  'troja': ('שעות הגן', 'https://www.botanicka.cz/pro-navstevniky/zakladni-informace/oteviraci-doba.html'),
  'troja-access': ('הגעה לגן', 'https://www.botanicka.cz/en/for-visitors/basic-info/how-to-get-to-us'),
@@ -44,18 +44,19 @@ SOURCES = {
  'nicholas': ('שעות St Nicholas', 'https://www.stnicholas.cz/en/tours/opening-hours/'),
  'fares': ('מחירי PID', 'https://pid.cz/en/tickets-and-fare/'),
  'pid': ('מתכנן מסלולים', 'https://pid.cz/en/'),
- 'tram17': ('חשמלית 17', 'https://pid.cz/zastavkove-jizdni-rady/?cid=17&from=1794524400&type=tram'),
- 'bus234': ('אוטובוס 234', 'https://pid.cz/linka/234'),
- 'pid-calendar': ('לוח הפעילות של PID בחגים', 'https://pid.cz/jizdni-rady-podle-linek/kalendar-provozu/'),
+ 'tram17': ('חשמלית 17', 'https://pid.cz/en/stop-timetables/?cid=17&from=1797980400&type=tram'),
+ 'bus234': ('אוטובוס 234', 'https://pid.cz/en/stop-timetables/?cid=234&from=1797980400&type=bus'),
+ 'pid-calendar': ('לוח הפעילות של PID בחגים', 'https://pid.cz/vanocni-a-novorocni-provoz-pid/'),
  'airport-pt': ('לשדה התעופה בתחבורה ציבורית', 'https://pid.cz/en/travel-information/airport-and-stations/'),
  'airport-security': ('בידוק ביטחוני בשדה', 'https://www.prg.aero/en/security-check'),
  'airport-early': ('מתי להגיע לשדה', 'https://www.prg.aero/en/how-early-my-flight-departs-do-i-need-be-airport'),
+ 'airport-queues': ('עומסים ועבודות בדרך לשדה', 'https://www.prg.aero/en/longer-waiting-times-passport-control'),
  'ees': ('מערכת EES בשדה', 'https://www.prg.aero/en/what-eu-entryexit-system-ees'),
  'funicular': ('מידע על הפוניקולר', 'https://pid.cz/en/funicular/'),
  'czk-rate': ('שער קורונה / שקל', 'https://wise.com/us/currency-converter/czk-to-ils-rate'),
 }
 
-# Opening hours on the visit date, read from operators on 4–5 December 2026.
+# Opening hours on the visit date, rechecked on 16 December 2026.
 # Closing and last-entry times are deadlines, not suggested arrival times.
 HOURS = {
  'Hradčanské náměstí': ('כיכר פתוחה. שטח Prague Castle פתוח 6:00–22:00.', 'castle-cs'),
@@ -76,10 +77,11 @@ HOURS = {
  'Old Town Hall': ('כל יום 9:00–20:00, גם המגדל; 20 בדצמבר יום רגיל, ושעות החג מתחילות ב-24 בדצמבר. לוח סיורי Circuit A מתפרסם בעמוד של Old Town Hall.', 'hall'),
  'Grand Café Orient': ('ימי חול 9:00–21:00, לפי בית הקפה.', 'orient'),
  'Powder Tower': ('מבחוץ בלבד.', None),
- 'Obecní dům, Municipal House': ('הקופה 10:00–19:00; הסיור כשעה. הלוח הציבורי של הסיורים מתפרסם כרגע רק עד 17 בדצמבר, אז השעות ל-22 בדצמבר עוד לא ידועות. ביום שלישי 8 בדצמבר היו סיורים באנגלית ב-13:00 וב-14:00; ביום שלישי 15 בדצמבר לא מופיע סיור.', 'municipal'),
+ 'Obecní dům, Municipal House': ('מבחוץ בלבד.', None),
  'Na Příkopě': ('רחוב פתוח; שעות החנויות משתנות לפי חנות.', None),
  'Pařížská': ('רחוב פתוח. Louis Vuitton, Pařížská 3: שלישי 10:00–19:00; לפי החנות, הכניסה בתיאום מראש בלבד. בשאר הבוטיקים השעות וחריגי החג משתנים לפי חנות.', ('parizska','lv')),
  'National Theatre': ('מבחוץ בלבד.', None),
+ 'National Theatre: The Nutcracker': ('המופע ב-11:00, מסתיים בסביבות 12:55, כולל הפסקה.', 'nutcracker'),
  'Petřín Gardens: Rose Garden והרמה העליונה': ('פארק פתוח.', 'petrin-gardens'),
  'Petřín Tower': ('המגדל 10:00–18:00. הפוניקולר בדרך כלל 7:00–22:15, כל 10 דק׳.', ('petrin-tower','funicular')),
  'Petřín Mirror Maze': ('אוקטובר–דצמבר כל יום 10:00–18:00. 20 בדצמבר יום רגיל; שעות החג מתחילות ב-24 בדצמבר.', 'maze'),
@@ -135,7 +137,7 @@ DAYS = [
       intro='בוקר רגוע, ואז יום אחד ממערב למזרח: בפוניקולר ל-Petřín: הליכה קצרה ב-Rose Garden, המגדל ו-Mirror Maze, ובחזרה בפוניקולר ל-Újezd, הליכה ברחובות Malá Strana בלי עצירת ביקור (הרובע היה בשבת), Charles Bridge מזרחה, ארוחת צהריים גמישה, Old Town Hall, Astronomical Clock ו-Týn מבחוץ, ובערב, כתחנה אחרונה, שוק חג המולד ב-Old Town Square. המגדל של Old Town Hall והשוק הם העוגנים של אחר הצהריים.',
       rows=[
        row('National Theatre','תיאטרון, מבחוץ בלבד','הליכה מ-Jungmann Hotel',8,12,
-           'הולכים לאורך Národní לכיוון הנהר. National Theatre עומד בפינה, ממש לפני Most Legií; רואים אותו מבחוץ בדרך.',target='National Theatre Prague'),
+           'הולכים לאורך Národní לכיוון הנהר. National Theatre עומד בפינה, ממש לפני Most Legií; רואים אותו מבחוץ בדרך. ביום רביעי נכנסים למופע The Nutcracker.',target='National Theatre Prague'),
        row('Petřín Gardens: Rose Garden והרמה העליונה','גן / פארק בראש הגבעה','גשר + פוניקולר',20,30,
            'חוצים את Most Legií לתחנה התחתונה של הפוניקולר ב-Újezd (כ-8–10 דק׳) ועולים בפוניקולר לתחנה העליונה. משם הליכה קצרה בשבילים העליונים: Rose Garden והרמה שליד המגדל. נשארים למעלה; השבילים התלולים בצד של Újezd לא תמיד מתוחזקים בחורף.',
            'לפני היציאה בדקו ב-PID שהפוניקולר פועל. כרטיס PID ל-24 שעות מכסה את שתי הנסיעות. אם הפוניקולר סגור: חשמלית 22 מ-Národní divadlo ל-Pohořelec, עלייה מתונה לפי השילוט לרמה העליונה, ובחזרה אותה חשמלית ל-Malostranské náměstí.',
@@ -180,7 +182,7 @@ DAYS = [
            target='Westfield Chodov Roztylská 2321/19 Prague',cover=('chodov',)),
       ], back='חזרה: מטרו C ישיר מ-Chodov ל-Muzeum, ו-10–12 דק׳ הליכה במורד Wenceslas Square ל-Jungmann Hotel; כ-30–35 דק׳. עם הרבה שקיות: Bolt מנקודת איסוף מותרת בקניון.'),
  dict(id='d5', date='2026-12-22', label='שלישי · 22 בדצמבר', title='הרובע היהודי, Grand Café Orient ו-Municipal House',
-      intro='הבוקר שמור לרובע היהודי, הגוש הראשון של היום, בכרטיס אחד. אחר כך Grand Café Orient, Powder Tower ו-Municipal House, ובסוף הליכה אחת מערבה לאורך Na Příkopě עד Můstek, ומשם דרך Old Town Square ל-Pařížská, רחוב בתי האופנה היוקרתיים. שני רחובות הקניות של הטיול הם רק היום. הכול ברגל, בטווח של כקילומטר. סיור ב-Municipal House באמצע היום או אחר הצהריים משתלב אחרי Orient; אם מוצע רק סיור מוקדם שמתנגש עם הרובע, רואים את המבנה מבחוץ ושומרים את הבוקר לרובע.',
+      intro='הבוקר שמור לרובע היהודי, בכרטיס אחד. אחר כך Grand Café Orient ועצירות מול החזיתות של Powder Tower ו-Municipal House. בסוף הולכים פעם אחת מערבה לאורך Na Příkopě עד Můstek, ומשם דרך Old Town Square ל-Pařížská, רחוב בתי האופנה היוקרתיים. שני רחובות הקניות של הטיול הם רק היום. הכול ברגל, בטווח של כקילומטר.',
       rows=[
        row('הרובע היהודי: Jewish Town of Prague','מוזיאון / בתי כנסת / בית קברות, כרטיס אחד','הליכה מ-Jungmann Hotel דרך Old Town Square',12,15,
            'כרטיס אחד לכל אדם, 600 קורונות (כ-85 ₪), ל-Maisel, Pinkas, Old-New, Spanish ו-Old Jewish Cemetery; תקף לשלושה ימי פתיחה, כניסה אחת לכל אתר. כשעתיים לנקודות העיקריות; הסיבוב המלא לוקח 2–3 שעות. הולכים דרך Old Town Square ו-Maiselova ל-Široká, ומגיעים ל-Pinkas כ-45–60 דק׳ אחרי הפתיחה (שעות הפתיחה מופיעות למעלה), לפני העומס הגדול.\n'
@@ -200,9 +202,8 @@ DAYS = [
            target='Grand Café Orient Ovocný trh 19 Prague',cover=('orient',)),
        row('Powder Tower','מגדל, מבחוץ בלבד','הליכה לסוף Celetná',2,3,
            'השער הגותי בקצה המזרחי של Old Town; רואים אותו מבחוץ. Municipal House צמוד אליו.'),
-       row('Obecní dům, Municipal House','סיור פנים בסגנון אר נובו','הליכה',1,2,
-           'סיור מודרך באנגלית בפנים המבנה, בשעה שהזמנתם.',
-           'סיור באמצע היום או אחר הצהריים משתלב כאן, אחרי Orient. אם מוצע רק סיור מוקדם שמתנגש עם הבוקר ברובע היהודי, או שאין סיור באנגלית, או שהכול מלא: רואים את המבנה מבחוץ.',cover=('municipal',)),
+       row('Obecní dům, Municipal House','מבנה אר נובו, מבחוץ בלבד','הליכה',1,2,
+           'עוצרים ב-Náměstí Republiky מול חזית האר נובו והפסיפס שמעל הכניסה.',cover=('municipal',)),
        row('Na Příkopě','רחוב קניות','הליכה',1,2,
            'מ-Náměstí Republiky, ליד Powder Tower, הולכים פעם אחת מערבה לאורך Na Příkopě עד Můstek. Na Příkopě ו-Pařížská הם שני רחובות הקניות של הטיול, ושניהם היום.',
            target='Na Příkopě Prague'),
@@ -212,34 +213,35 @@ DAYS = [
            target='Pařížská 1, Prague'),
       ], back='חזרה: מהקצה של Pařížská ליד Old Town Square, 8–12 דק׳ הליכה ל-Jungmann Hotel; יותר אם ממשיכים במעלה הרחוב.',
       ),
- dict(id='d6', date='2026-12-23', label='רביעי · 23 בדצמבר', title='Troja ושוק חג המולד ב-Wenceslas Square',
-      intro='בוקר רגוע, ואז Troja ב-Bolt: מגיעים ל-Fata Morgana סביב הצהריים, ואחריה הגנים הפתוחים באור יום. המטרה: Troja בחצי יום, כולל הנסיעות. בחזרה ארוחת צהריים מאוחרת ליד המלון, ובערב שוק חג המולד ב-Wenceslas Square ומסעדת הפתעה ליד Charles Bridge.',
+ dict(id='d6', date='2026-12-23', label='רביעי · 23 בדצמבר', title='The Nutcracker, Troja ושוק חג המולד ב-Wenceslas Square',
+      intro='מתחילים במופע The Nutcracker ב-National Theatre. אחריו מקדישים ל-Troja חצי יום, כולל הנסיעות ב-Bolt. מבקרים בחממה תחילה, ואז עושים סיבוב קצר בגנים באור יום. חוזרים למלון לנוח ולארוז, ואחר כך יוצאים לשוק חג המולד ב-Wenceslas Square ולמסעדת הפתעה ליד Charles Bridge.',
       rows=[
+       row('National Theatre: The Nutcracker','בלט','הליכה מ-Jungmann Hotel',8,12,
+           'המופע בבניין ההיסטורי של National Theatre ב-Národní 2. מגיעים 25–35 דק׳ לפני תחילת המופע.',
+           'אוכלים משהו קטן בהפסקה או לפני שעולים ל-Bolt.',
+           target='National Theatre Národní 2 Prague'),
        row('Fata Morgana, Prague Botanical Garden','חממה טרופית','Bolt לחניון Zoo Praha ב-Pod Havránkou + הליכה',40,55,
-           'מזמינים Bolt מנקודת איסוף מותרת ליד המלון לחניון של Zoo Praha ברחוב Pod Havránkou, שהגן עצמו ממליץ עליו, והולכים משם ברגל לכניסה של Fata Morgana ב-Trojská 750/194, לפי השילוט. ההליכה כ-15–20 דק׳ (הערכה), חלקה בעלייה. יוצאים מהמלון כך שמגיעים לחממה סביב הצהריים, ומתחילים בה.',
-           'אל תזמינו רכב לרחובות Nádvorní או Trojská ליד הגן: הכניסה מותרת רק לתושבים ולבעלי היתר, ואין חריג כללי למוניות. גיבוי בתחבורה ציבורית: מ-Staroměstská חשמלית 17 ל-Nádraží Holešovice, ומשם אוטובוס 234 לתחנה Botanická zahrada Troja, ליד החממה. ב-23 בדצמבר PID עובדת לפי לוח חופשת חג המולד; בדקו את התדירות באפליקציה.',
+           'מיד אחרי המופע מזמינים Bolt מנקודת איסוף מותרת ליד התיאטרון, מחוץ לתחנת החשמלית, לחניון של Zoo Praha ברחוב Pod Havránkou. משם הולכים כ-15–20 דק׳ לכניסה של Fata Morgana ב-Trojská 750/194, חלק מהדרך בעלייה. אם הנסיעה מתעכבת, נכנסים ישר לחממה לפני הכניסה האחרונה ומוותרים על הסיבוב בחוץ.',
+           'אל תזמינו רכב לרחובות Nádvorní או Trojská ליד הגן: הכניסה מותרת רק לתושבים ולבעלי היתר, ואין חריג כללי למוניות. גיבוי בתחבורה ציבורית: מתחנת Národní divadlo שעל גדת הנהר, חשמלית 17 ל-Nádraží Holešovice, ומשם אוטובוס 234 לתחנה Botanická zahrada Troja, ליד החממה. ב-23 בדצמבר PID עובדת לפי לוח חופשת חג המולד; בדקו את התדירות באפליקציה.',
            target='Fata Morgana greenhouse, Prague Botanical Garden Troja',cover=('troja','fata'),links=('troja-zoo','troja-roads','tram17','bus234','troja-faq','pid-calendar')),
        row('הגנים הפתוחים ב-Troja','גן בוטני / תצפית מהכרם','הגשרון מהחממה + הליכה בגן',5,10,
-           'מהחממה עוברים בגשרון להולכי רגל, המעבר היחיד בין שני החלקים, וממשיכים במדרון Stráň ובגן הנוי עד התצפית של St Claire’s Vineyard. ביקור ממוקד באור יום, ויציאה בצד של Kovárna.',
+           'מהחממה עוברים בגשרון להולכי רגל לסיבוב קצר בגן הנוי באור יום. ממשיכים לכיוון St Claire’s Vineyard ויוצאים בצד של Kovárna לפני הסגירה.',
            'כרטיס אחד לחממה ולגנים. אחרי שיוצאים מהמתחם דרך אחת היציאות, אי אפשר להיכנס שוב באותו הכרטיס.',
            target='St. Clare Vineyard Prague Botanical Garden Troja',links=('troja-move',)),
-       row('ארוחת צהריים מאוחרת ליד Wenceslas Square',MEAL,'הליכה מ-Kovárna + Bolt + הליכה',30,45,
-           'מהיציאה ליד Kovárna הולכים 5–10 דק׳ לאורך U Trojského zámku לצד של Zoo Praha, ומזמינים Bolt מנקודה מותרת שם, למשל ליד החניון ב-Pod Havránkou; לא ב-Nádvorní ולא בתחנת האוטובוס. יורדים בנקודת הורדה מותרת ליד המלון ואוכלים באזור.',
-           'גיבוי בתחבורה ציבורית: מ-Kovárna אוטובוס 112 או 234, כ-9 דק׳ ל-Nádraží Holešovice, ומשם מטרו C ישיר ל-Muzeum, בראש Wenceslas Square; גם האוטובוס הזה לפי לוח חופשת חג המולד.',
-           target='Václavské náměstí Prague'),
-       row('שוק חג המולד ב-Wenceslas Square',MARKET,'הליכה',2,5,
-           'החלק התחתון של Václavské náměstí, שוק חג המולד הגדול השני, ממש ליד המלון.',
+       row('שוק חג המולד ב-Wenceslas Square',MARKET,'הליכה מ-Kovárna + Bolt למלון + הליכה',30,45,
+           'מהיציאה ליד Kovárna הולכים 5–10 דק׳ לאורך U Trojského zámku לצד של Zoo Praha, ומזמינים Bolt מנקודה מותרת ליד החניון ב-Pod Havránkou. אם יצאתם ישירות מהחממה, חוזרים לאותה נקודת איסוף מהכניסה שלה. יורדים ליד המלון למנוחה ואריזה, ואז הולכים 2–5 דק׳ לשוק בחלק התחתון של Václavské náměstí.',
+           'גיבוי: מ-Kovárna אוטובוס 112 או 234 ל-Nádraží Holešovice, ומשם מטרו C ל-Muzeum בראש Wenceslas Square. האוטובוסים פועלים לפי לוח חופשת החג.',
            target='Wenceslas Square Christmas Market, Prague',cover=('wenceslas-market',)),
        row('מסעדת הפתעה ליד Charles Bridge',MEAL,'הליכה לאזור הגשר',12,18,
            'ב-20:00.',target='Charles Bridge, Prague'),
-      ], back='חזרה: מאזור Charles Bridge ל-Jungmann Hotel ברגל. אורזים הערב.',
+      ], back='חזרה: מאזור Charles Bridge ל-Jungmann Hotel ברגל.',
       ),
  dict(id='d7', date='2026-12-24', label='חמישי · 24 בדצמבר', title='חזרה הביתה',
       intro='טיסה הביתה ב-24 בדצמבר: PRG 12:45 → TLV 17:35, שעון מקומי. שעות מאושרות בכרטיס; משך הטיסה 3 שע׳ 50 דק׳. ארוחת בוקר וצ׳ק-אאוט לפני הנסיעה לשדה.',
       rows=[row('Prague Airport Terminal 1',AIRPORT,'Bolt, כולל גישה לנקודת האיסוף ואיסוף',45,65,
                 'Bolt מ-Jungmann Hotel ל-Terminal 1, לטיסה מחוץ לשנגן לתל אביב; ודאו את הטרמינל בכרטיס. הנסיעה עצמה כ-30–45 דק׳, ועוד זמן לגישה ולאיסוף. אנחנו מתכננים להגיע לטרמינל כשלוש שעות לפני ההמראה, כמרווח ביטחון שלנו; שדה התעופה עצמו ממליץ על לפחות שעתיים עם מזוודה רשומה. ב-Terminal 1: צ׳ק-אין וביקורת דרכונים, והבידוק הביטחוני בשער. נוזלים עד 100 מ״ל למיכל, בשקית שקופה אחת שניתנת לסגירה, של ליטר.',
-                'מתחילים בהזמנת הנסיעה כארבע וחצי שעות לפני ההמראה. אשרו את נקודת האיסוף המותרת מול המלון והאפליקציה, ובדקו את סידורי ארוחת הבוקר בערב חג המולד. אם אף נהג לא מקבל במהירות: מונית דרך הקבלה, או 2–4 דק׳ הליכה ל-Můstek, מטרו A ל-Nádraží Veleslavín ומשם טרוליבוס 59 ל-Terminal 1, בסך הכול כ-40–50 דק׳ בכרטיס ל-90 דקות. הפעילו את הכרטיס לפחות 60 שניות לפני הכניסה לאזור התשלום במטרו. ב-24 בדצמבר PID עובדת לפי לוח זמנים של שבת או לוח מיוחד; אל תצפו לתדירות של יום חול.',
-                target='Václav Havel Airport Prague Terminal 1',links=('airport-early','airport-security','pid-calendar'))],
+                'מתחילים בהזמנת הנסיעה כארבע וחצי שעות לפני ההמראה. שדה התעופה מזהיר מעומס בביקורת הדרכונים לנוסעים מחוץ לאיחוד ומעבודות בכביש הגישה. אשרו את נקודת האיסוף מול המלון והאפליקציה ואת סידורי ארוחת הבוקר בערב חג המולד. גיבוי: מונית דרך הקבלה, או 2–4 דק׳ הליכה ל-Můstek, מטרו A ל-Nádraží Veleslavín ומשם טרוליבוס 59 ל-Terminal 1, בסך הכול כ-40–50 דק׳ בכרטיס ל-90 דקות. הפעילו את הכרטיס לפחות 60 שניות לפני הכניסה לאזור התשלום במטרו. ב-24 בדצמבר PID עובדת לפי לוח שבת של חופשת החג.',
+                target='Václav Havel Airport Prague Terminal 1',links=('airport-early','airport-queues','airport-security','pid-calendar'))],
       back=''),
 ]
 
@@ -249,7 +251,6 @@ HOTEL = (
  'אשרו הגעה מאוחרת וגישה במקרה של עיכוב בטיסה, את ארוחת הבוקר ואת הצ׳ק-אאוט המוקדם בערב חג המולד. בקשו חדר שקט ואשרו את נקודת האיסוף וההורדה המותרת ל-Bolt; מגבלות תנועה באזור המדרחוב עלולות לחייב הליכה קצרה עם המזוודות. תנאי התשלום, ארוחת הבוקר והביטול הם אלה שבהזמנה שלכם, ולא מניחים אותם כאן.',
 )
 BOOKINGS = [
- ('כשלוח הסיורים של 22 בדצמבר מתפרסם', 'סיור באנגלית ב-Municipal House', 'ב-5 בדצמבר הלוח הציבורי עדיין הגיע רק עד 17 בדצמבר. אם רוצים סיור, הזמינו ב-22 בדצמבר שעה באמצע היום או אחר הצהריים, אחרי הבוקר ברובע היהודי. אם מוצע רק סיור מוקדם שמתנגש עם הרובע, אין סיור באנגלית או שאין מקום, רואים את המבנה מבחוץ. אל תסמכו על החלפה עם הסיור ב-Old Town Hall, שהתוספת שלו נמכרת רק באותו יום.', 'municipal'),
  ('1–3 ימים לפני הטיסה הביתה', 'איסוף Bolt בערב חג המולד', 'בדקו אם Bolt מציעה נסיעה מתוזמנת מהמלון וקראו את התנאים; הזמנה מראש לא מבטיחה נהג. אחרת, הזמינו בבוקר עם המרווח שמופיע ביום החזרה. אשרו את נקודת המפגש מול המלון ושמרו מונית דרך הקבלה כגיבוי.', None),
 ]
 MARKETS = [
